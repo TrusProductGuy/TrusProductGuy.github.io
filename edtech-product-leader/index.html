@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Andy Trus — Product Leader</title>
+<meta name="description" content="EdTech product leader with 14 years of experience building products, changing how teams work, and bringing people along.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F0E6; --card:#FBF8F2; --ink:#1B1F2A; --muted:#625F57;
+  --accent:#C0432A; --rule:#D9D1C0; --deep:#1B1F2A;
+  --serif:'Fraunces',Georgia,serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --sans:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+/* header */
+header{border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;gap:16px;flex-wrap:wrap}
+header .name{font-family:var(--serif);font-weight:600;font-size:19px;text-decoration:none}
+header nav{display:flex;gap:22px}
+header nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent;transition:.15s}
+header nav a:hover{color:var(--accent);border-color:var(--accent)}
+header nav a.resume{color:var(--ink);border-color:var(--ink)}
+
+/* hero */
+.hero{padding:64px 0 56px}
+.hero .eyebrow{color:var(--accent);margin-bottom:26px;font-size:14px;letter-spacing:.1em}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.7vw,52px);line-height:1.12;letter-spacing:-.02em;margin-bottom:30px}
+h1 .l{display:block}
+h1 em{font-style:italic;font-weight:400;color:var(--accent)}
+@media(min-width:900px){h1 .l{white-space:nowrap}}
+.hero p.lede{font-size:21px;line-height:1.55;text-wrap:pretty}
+.hero p.lede + p.lede{margin-top:16px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.tile{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--ink);padding:22px 22px 24px;border-radius:2px}
+.tile:nth-child(2){border-top-color:var(--accent)}
+.tile .tag{color:var(--accent);margin-bottom:14px}
+.tile .num{font-family:var(--serif);font-weight:600;font-size:46px;line-height:1;letter-spacing:-.02em;margin-bottom:12px}
+.tile .cap{font-size:15.5px;line-height:1.45;color:var(--muted)}
+
+/* sections */
+section.s{padding:56px 0;border-top:1px solid var(--rule)}
+.s .head{display:flex;gap:18px;align-items:baseline;margin-bottom:12px}
+.s .head .n{color:var(--accent)}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-.015em}
+.s .intro{font-size:20px;margin:16px 0 36px}
+
+/* looking for */
+.lk{display:grid;grid-template-columns:232px 1fr;gap:8px 32px;padding:20px 0;border-top:1px solid var(--rule)}
+.lk h3{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.3}
+.lk p{font-size:18px;color:#34373e;text-wrap:pretty}
+.lk p.alt{margin-top:12px;padding-left:14px;border-left:3px solid var(--accent);font-size:17px;color:#4a4c52}
+.glance{display:grid;grid-template-columns:.95fr 1.75fr 1.2fr 1fr;background:var(--card);border:1px solid var(--rule);margin:28px 0 32px}
+.glance>div{padding:16px 20px;border-right:1px solid var(--rule)}
+.glance>div:last-child{border-right:none}
+.gl{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.gv{display:block;font-size:17px;line-height:1.4;color:var(--ink);font-weight:600;text-wrap:pretty}
+
+.lk:last-child,.pillar:last-child{padding-bottom:0}
+.p:last-child{padding-bottom:0}
+.p.wide{grid-column:1 / -1}
+
+/* value pillars */
+.pillar{display:grid;grid-template-columns:300px 1fr;gap:0 48px;padding:36px 0;border-top:1px solid var(--rule)}
+.pillar h3{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.2;letter-spacing:-.01em;margin-bottom:12px}
+.pillar p.b{font-size:18.5px;color:#34373e}
+.pillar ul{list-style:none}
+.pillar li{text-wrap:pretty;position:relative;padding-left:22px;margin-bottom:10px;font-size:17px;line-height:1.5;color:#4a4c52}
+.pillar li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--accent)}
+
+/* philosophies */
+.phil{background:var(--deep);color:#EFE9DB;border-top:none}
+.phil .head .n{color:#E98A72}
+.phil .intro{color:#B9B3A4}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.p{padding:24px 0 26px;border-top:1px solid #3a3f4d}
+.ptag{color:#E98A72;margin-bottom:10px;letter-spacing:.08em;line-height:1.5}
+.p h3{font-family:var(--serif);font-weight:600;font-style:italic;font-size:24px;line-height:1.25;margin-bottom:8px;color:#fff}
+.p p{font-size:17px;color:#C9C3B4}
+
+/* closing */
+.close{padding:56px 0 56px;border-top:1px solid var(--rule)}
+.close p.big{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.3;letter-spacing:-.01em;margin-bottom:28px}
+.close .links{display:flex;gap:28px;flex-wrap:wrap}
+.close .links a{text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px;font-weight:600}
+.close .links a:hover{color:var(--accent)}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media(max-width:860px){
+  .tiles{grid-template-columns:1fr 1fr}
+  .pgrid{grid-template-columns:1fr}
+  .lk{grid-template-columns:1fr}
+  .glance{grid-template-columns:1fr 1fr}
+  .glance>div:nth-child(2){border-right:none}
+  .glance>div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .pillar{grid-template-columns:1fr}
+  .pillar ul{margin-top:16px}
+  .hero{padding-top:48px}
+}
+@media(max-width:480px){
+  body{font-size:17px}
+  .tiles{grid-template-columns:1fr}
+  .hero p.lede{font-size:19px}
+  .wrap{padding:0 20px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+/* ============ CONTENT — edit here only ============ */
+const CONFIG = {
+  name: "Andy Trus",
+  resume: "Andy_Trus_Resume.pdf",
+  linkedin: "https://www.linkedin.com/in/andy-trus",
+  email: "trus.productguy@gmail.com",
+
+  hero: {
+    eyebrow: "EdTech product leader · 14 years · B2B and B2B2C",
+    line1: "Four times, I started with no playbook.",
+    line2: "Each time, I built the playbook.",
+    paras: [
+      "I've spent 14 years in EdTech product, working both at scale and from zero: leading product as Director for WebAssign, a $100M+ a year platform, and building new products from scratch. Today, I'm building a team of two PMs at McGraw Hill for the digital experience of assessments, and relearning what product means in the AI era.",
+      "Each time, that meant defining the direction, what good looks like, and the team to deliver it. Now, I'm looking for a Director or Head of Product role where I can do that again, with a team of PMs I can help grow toward the biggest successes of their careers."
+    ],
+    tiles: [
+      { tag: "Grew", num: "21%", cap: "unit growth in three years for the Statistics product line I managed, while other lines were flat or declining" },
+      { tag: "AI, with a payoff", num: "$2.75M", cap: "saved each year in vendor content-review costs by an AI tool I led the launch of at McGraw Hill" },
+      { tag: "Built 0 → 1", num: "150K+", cap: "students placed into math courses by a digital assessment product I took from concept to market" },
+      { tag: "Platform scale", num: "$100M+", cap: "a year in WebAssign platform revenue across 1M+ students, where I led product as Product Director" }
+    ]
+  },
+
+  looking: {
+    n: "01", title: "What I'm looking for",
+    glance: [
+      { l: "Role", v: "Director, Head of Product, or Group PM" },
+      { l: "Market", v: "K-12 or higher-ed EdTech, sales-led B2B or B2B2C; open to corporate learning" },
+      { l: "Size", v: "Roughly 50\u2060\u2013\u2060500 people, flexible for the right fit" },
+      { l: "Location", v: "Remote, or hybrid near the Triangle" }
+    ],
+    rows: [
+      { h: "Leadership, autonomy, and access", b: "Title matters less than scope, trust, access to decision-makers, and the ability to own outcomes and shape how the organization builds product.", alt: "I'd also consider a Principal PM role that carries real organizational impact as well as product impact." },
+      { h: "A team to lead and develop", b: "I manage two PMs today and love developing product talent. I want a team of PMs I can help grow toward the biggest successes of their careers, and I'll step into the details when it matters." },
+      { h: "Small enough to make a real impact", b: "At this size, product leadership sits close to the executive team, and my decisions show up in the product and in how we build it." },
+      { h: "Changing the status quo", b: "I don't want to maintain what exists, I want to change it. I look for business problems worth solving: a stale product, a new market, or something AI makes possible. That's why I'm in EdTech, where better products mean students learn more and teachers get time back." }
+    ]
+  },
+
+  value: {
+    n: "02", title: "Where I bring value",
+    pillars: [
+      { h: "Deep EdTech product experience",
+        b: "I know the EdTech product landscape end to end: how teachers and students use it, how institutions buy it, and the business models behind it.",
+        pts: [
+          "Both K-12 and higher education, deep in math and science (STEM), with hundreds of customer conversations across industry conferences, sales calls, and user research.",
+          "Teacher and student workflows, from course setup and analytics to assessment, practice, placement, and LMS integrations, including Class Insights, an award-winning suite that had students practicing 1 million problems in three months.",
+          "Content development, from textbooks and video lessons to working with authors and vendors, plus accessibility work that helped a product pass its formal audit."
+        ] },
+      { h: "Building, evolving, and changing products",
+        b: "I've built new products, taken on ambiguous problems, and transformed existing ones. At Lulu, WebAssign, Cengage, and McGraw Hill, I started without an established playbook and set the direction myself.",
+        pts: [
+          "Led the launch of an AI tool that finds errors in assessment content, saving $2.75M a year in vendor review costs and changing how content gets reviewed.",
+          "Created two 0 → 1 products: a math placement assessment line that placed 150K+ students into courses, and a developmental math product built on growth-mindset content and gamification.",
+          "Led the strategy and planning to fold a $15M+ Chemistry product into the core platform to cut churn and the cost of running two similar products."
+        ] },
+      { h: "Product leadership beyond the roadmap",
+        b: "I coach PMs, work across engineering, sales, marketing, and customer teams, and shape how the organization does product, from operating models to quality to decisions, all tied to retention, adoption, and revenue.",
+        pts: [
+          "Defined the acquisition, engagement, and retention KPIs and built the dashboards that became the standard across McGraw Hill's K-12 product lines, then used AI to automate much of building them.",
+          "The Associate PMs I've mentored have been promoted.",
+          "Championed AI across the organization as a prototyping tool, thought partner, and doer: I founded an adoption committee and built an agent that raises PRD quality on my team."
+        ] }
+    ]
+  },
+
+  phil: {
+    n: "03", title: "How I think about product",
+    intro: "Lessons from 14 years of EdTech product, and from the product management content I consume in my free time, including Lenny's Newsletter, Shreyas Doshi, Gibson Biddle, Teresa Torres, Melissa Perri, Marty Cagan, and many others.",
+    items: [
+      { tag: "From years of launches and sales calls", t: "Hear it from the customer, not the ticket.", b: "Many launch failures are avoidable with the right questions asked of customers up front. I join the discovery and sales conversations myself, and I'd rather challenge the plan early than explain afterward why we got it wrong." },
+      { tag: "From restructuring around OKRs at McGraw Hill", t: "Busy isn't progress.", b: "Meetings, tickets, and features are activity. The better question is what changed for a customer, not how many tickets closed." },
+      { tag: "From my AI work", t: "A good AI demo isn't an opportunity.", b: "A demo shows what's possible, not what's worth doing. The fundamentals haven't changed: find a problem, iterate on a solution, measure the results. I always ask whether AI can make it faster or better, but the time it saves often goes back into quality." },
+      { tag: "From how I work with stakeholders", t: "Lead with a point of view.", b: "I'm collaborative, but I'm not a consensus PM. I listen to stakeholders, customers, and data, form a point of view, and invite people to challenge it. Even when I don't take their feedback, people appreciate being part of the process." }
+    ]
+  },
+
+  close: "If you come across a role that needs someone to build, change, or grow something, I'd like to hear about it."
+};
+
+/* ============ RENDER — don't touch for content edits ============ */
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const C = CONFIG;
+const html = `
+<header><div class="wrap">
+  <a class="name" href="#top">${esc(C.name)}</a>
+  <nav class="mono">
+    <a class="resume" href="${C.resume}" target="_blank" rel="noopener">Résumé</a>
+    <a href="${C.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:${C.email}">Email</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow mono">${esc(C.hero.eyebrow)}</div>
+  <h1><span class="l">${esc(C.hero.line1)}</span><span class="l"><em>${esc(C.hero.line2)}</em></span></h1>
+  ${C.hero.paras.map(p=>`<p class="lede">${esc(p)}</p>`).join('')}
+  <div class="tiles">
+    ${C.hero.tiles.map(t=>`<div class="tile"><div class="tag mono">${esc(t.tag)}</div><div class="num">${esc(t.num)}</div><div class="cap">${esc(t.cap)}</div></div>`).join('')}
+  </div>
+</div></section>
+
+<section class="s"><div class="wrap">
+  <div class="head"><span class="n mono">${C.looking.n}</span><h2>${esc(C.looking.title)}</h2></div>
+  <div class="glance">${C.looking.glance.map(g=>`<div><span class="gl mono">${esc(g.l)}</span><span class="gv">${esc(g.v)}</span></div>`).join('')}</div>
+  ${C.looking.rows.map(r=>`<div class="lk"><h3>${esc(r.h)}</h3><div><p>${esc(r.b)}</p>${r.alt?`<p class="alt">${esc(r.alt)}</p>`:''}</div></div>`).join('')}
+</div></section>
+
+<section class="s"><div class="wrap">
+  <div class="head"><span class="n mono">${C.value.n}</span><h2>${esc(C.value.title)}</h2></div>
+  <div style="height:20px"></div>
+  ${C.value.pillars.map(p=>`<div class="pillar"><div><h3>${esc(p.h)}</h3><p class="b">${esc(p.b)}</p></div><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
+</div></section>
+
+<section class="s phil"><div class="wrap">
+  <div class="head"><span class="n mono">${C.phil.n}</span><h2>${esc(C.phil.title)}</h2></div>
+  <p class="intro">${esc(C.phil.intro)}</p>
+  <div class="pgrid">
+    ${C.phil.items.map(p=>`<div class="p${p.wide?' wide':''}"><div class="ptag mono">${esc(p.tag)}</div><h3>${esc(p.t)}</h3><p>${esc(p.b)}</p></div>`).join('')}
+  </div>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <p class="big">${esc(C.close)}</p>
+  <div class="links">
+    <a href="mailto:${C.email}">${esc(C.email)}</a>
+    <a href="${C.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="${C.resume}" target="_blank" rel="noopener">Résumé (PDF)</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© ${new Date().getFullYear()} Andy Trus</span><span>Built with Claude, guided by my own taste and judgment.</span></div></footer>
+`;
+document.getElementById('app').innerHTML = html;
+</script>
+</body>
+</html>
