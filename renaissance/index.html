@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* =====================================================================
+   CONTENT. Edit text and links here only. Design and render logic live below.
+   Inline links: [text](https://url)
+   ===================================================================== */
+const CONFIG = {
+  company: "Renaissance",
+  role: "Director, MTSS & Analytics Products",
+  pageTitle: "Andy Trus | Director, MTSS & Analytics Products at Renaissance",
+  resume: { label: "Résumé (PDF)", file: "Andy_Trus_Resume_Renaissance.pdf" },
+
+  hero: {
+    eyebrow: "Director, MTSS & Analytics Products · Renaissance",
+    headline: [
+      "There's a gap between a score and a decision.",
+      "We've built the products that close it."
+    ],
+    lede: "Product Director who led product for WebAssign, a $100M+ a year learning and testing platform, and today leads a product team improving K-12 digital assessments at McGraw Hill. Fifteen years in product, fourteen in EdTech, with assessment, analytics and the integrations that connect them as the through-line. MTSS is where that work matters most: a school team reads the evidence and decides what a student needs next.",
+    stats: [
+      { value: "$100M+", label: "a year learning and testing platform we led product for at WebAssign" },
+      { value: "15+", label: "years in product, 14 of them in EdTech" },
+      { value: "$2.75M", label: "annual savings from an AI content-review tool shipped at McGraw Hill" },
+      { value: "90 days", label: "from Gen AI math idea to proof of concept" }
+    ]
+  },
+
+  why: {
+    title: "Why Renaissance and why this role",
+    items: [
+      {
+        label: "The mission",
+        claim: "See every student.",
+        text: "That is [Renaissance's own promise](https://www.renaissance.com/), and [its products reach over a third of US schools](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5480142008). Screening exists so that no student is overlooked, and MTSS is where being seen turns into a plan. Few products in K-12 sit closer to that moment."
+      },
+      {
+        label: "The work",
+        claim: "The point where data becomes action.",
+        text: "Most assessment products end at a score. MTSS starts there: a team reads the evidence, chooses a support, and checks whether it worked. Making that loop fast and trustworthy for a busy school team is the product problem this role is built around."
+      },
+      {
+        label: "The moment",
+        claim: "Renaissance Intelligence is new, and the MTSS side is the human half of it.",
+        text: "[Renaissance Intelligence launched in February 2026](https://www.k12dive.com/press-release/20260219-renaissance-launches-first-of-its-kind-education-intelligence-system-that-r-1/) to connect assessment, grouping, instruction and practice. Its stated aim of AI that serves educators rather than replacing them is the right one. Deciding how it meets the decisions MTSS teams own is worth doing carefully."
+      },
+      {
+        label: "The product",
+        claim: "One view of the whole student.",
+        text: "[eduCLIMBER brings academic, behavior, attendance, social-emotional and intervention data together](https://www.illuminateed.com/?p=8684). Designing data so a team can see the whole student and act on it, instead of just reading more of it, is the part of product that is most rewarding."
+      },
+      {
+        label: "The role",
+        claim: "A team to grow across a real portfolio.",
+        text: "[The role leads product managers and product owners](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5480142008) across eduCLIMBER, eSchoolData and Kelvin Pulse. Setting direction with a team of PMs and building how that team does product is the work that matters most in the next role."
+      }
+    ]
+  },
+
+  bring: {
+    title: "What we'd bring to the role",
+    cards: [
+      {
+        title: "Make assessment data something teams act on",
+        text: "Analytics earns its place when the reader knows what to do next. Class Insights, the award-winning analytics suite we launched at WebAssign, saw students practice 1 million math and science problems within three months of launch. A data analysis tool in our Statistics line was rated by more than 80% of teachers as improving teaching and learning outcomes. A 0-to-1 placement assessment sorted 150K+ students into the right math course. At McGraw Hill, the KPI dashboards we built became the standard across K-12 product lines."
+      },
+      {
+        title: "Own the data plumbing between systems",
+        text: "Rostering and integrations decide whether a data product gets adopted or abandoned. We have delivered LTI and rostering integrations with learning management systems across several products at Cengage and McGraw Hill. At McGraw Hill we led the third-party assessment integration work that supports state-wide K-12 sales, and built the team that did the engineering behind it. Today we also work on McGraw Hill's K-12 dyslexia screener, built on Stanford's ROAR, where screening and progress monitoring shape the product."
+      },
+      {
+        title: "Build the team and the way it works",
+        text: "At McGraw Hill we were hired to establish a new product team and operating model, then reorganized it around OKRs, which improved impact, velocity and delivery predictability. It was the fourth role in a row (Lulu, WebAssign, Cengage, McGraw Hill) where strategy, process and operating model had no playbook to inherit. At WebAssign we built new discovery and collaboration processes, and the two associate PMs we mentored there were promoted within one and two years."
+      },
+      {
+        title: "Put AI inside the workflow teams already trust",
+        text: "The opportunity for an MTSS product is feature-level: AI that makes the evidence in a team meeting faster to find and easier to trust, such as why a student was flagged and what changed since the last intervention, inside the product teams already open. That is different from adding another AI tool to learn. At McGraw Hill we shipped an internal AI tool that saves $2.75M a year in vendor content review by catching errors in assessment content. At WebAssign we took a Gen AI math concept to a proof of concept in 90 days."
+      }
+    ]
+  },
+
+  questions: {
+    title: "Questions I'm sitting with",
+    items: [
+      {
+        title: "Where should the AI stop?",
+        anchor: "Renaissance Intelligence now connects [assessment, grouping, instruction, practice and proficiency in one workflow](https://www.k12dive.com/press-release/20260219-renaissance-launches-first-of-its-kind-education-intelligence-system-that-r-1/), and eduCLIMBER is where school teams [plan supports and evaluate whether interventions are working](https://www.illuminateed.com/educlimber-roadmap/). Those decisions belong to school teams. When the next step for a student can be suggested by AI and decided by a team, the product has to choose its role:",
+        fork: [
+          { tag: "A", text: "Propose and defer. The AI suggests groupings and tier moves, the team approves, and every override becomes a signal to learn from." },
+          { tag: "B", text: "Explain, don't recommend. The AI shows why a student was flagged and what changed, and the team writes the plan." },
+          { tag: "C", text: "Draft the paperwork. The AI writes the intervention plan and the documentation a district keeps, and the team signs off." }
+        ],
+        impact: "A means measuring override rates and time to a decision. B means investing in evidence and explanation views before any suggestion engine. C means promising a level of documentation quality that has to hold up in a district's own review."
+      },
+      {
+        title: "Neutral intake or first-party depth?",
+        anchor: "eduCLIMBER is built around a [whole-child view](https://www.illuminateed.com/?p=8684) of academic, behavior, attendance, social-emotional and intervention data, and it [connects FastBridge screening and progress-monitoring data](https://www.illuminateed.com/?p=8608) to the rest of that picture. The more it holds, the more it matters where the data comes from. eduCLIMBER could win by being:",
+        fork: [
+          { tag: "A", text: "Neutral intake. The place any district's data lands, measured by how many outside sources a district connects." },
+          { tag: "B", text: "First-party depth. The tightest loop to Renaissance's own screening and progress-monitoring data." },
+          { tag: "C", text: "Neutral intake, opinionated next step. Open to any data, but with a strong point of view on the intervention workflow." }
+        ],
+        impact: "A funds connector breadth and data-quality tooling. B funds depth inside Renaissance's own assessments and a pricing story tied to them. C funds the intervention workflow and what it can credibly promise districts about outcomes."
+      },
+      {
+        title: "What should “did it work?” mean?",
+        anchor: "eduCLIMBER's [Effectiveness Report](https://www.illuminateed.com/educlimber-roadmap/) visualizes changes in achievement and growth between assessment periods. Effectiveness can be read three different ways, and a product only gets to be the system of record for one of them first:",
+        fork: [
+          { tag: "A", text: "The student. Did this plan work for this child?" },
+          { tag: "B", text: "The program. Is this intervention working across our schools?" },
+          { tag: "C", text: "The process. Did the team follow its plan, and can it show that?" }
+        ],
+        impact: "A builds student timelines and early alerts. B builds comparison groups and a promise about outcomes that research would have to back. C builds documentation and fidelity tracking. Picking the wrong one produces a report districts admire and don't use."
+      }
+    ]
+  },
+
+  closing: "We'd welcome a conversation on any of these, especially where Renaissance sees it differently: our lean is AI that shows its work with teams making the call, and an MTSS layer that earns trust by being open to every district's data.",
+
+  contact: {
+    linkedin: { label: "LinkedIn", url: "https://www.linkedin.com/in/andy-trus" },
+    email: { label: "trus.productguy@gmail.com", url: "mailto:trus.productguy@gmail.com" }
+  },
+
+  footer: "Built with Claude."
+};
+</script>
+<title>Andy Trus | Director, MTSS & Analytics Products at Renaissance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Palette from Renaissance's identity: a warm red against black, white and warm grays */
+  :root {
+    --red: #D7352B;
+    --red-deep: #B3261E;
+    --ink: #1B1A19;
+    --paper: #FBF9F6;
+    --warm-1: #F2EEE9;
+    --warm-2: #DDD6CD;
+    --warm-3: #6A645D;
+    --serif: "Fraunces", Georgia, serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    --sans: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 18px; line-height: 1.55; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  a { color: var(--red-deep); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--ink); }
+  p, li { text-wrap: pretty; }
+
+  /* header */
+  .top { border-bottom: 1px solid var(--warm-2); }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .top .who { font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+  .top .who b { color: var(--red-deep); font-weight: 500; }
+  .resume-link { font-family: var(--mono); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--ink); padding: 8px 14px; color: var(--ink); white-space: nowrap; }
+  .resume-link:hover { background: var(--ink); color: var(--paper); }
+
+  /* hero */
+  .hero { padding: 64px 0 56px; }
+  .eyebrow { font-family: var(--mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--red-deep); margin: 0 0 22px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(25px, 4vw, 48px); line-height: 1.14; letter-spacing: -.015em; margin: 0 0 28px; }
+  h1 .line { display: block; }
+  h1 .line + .line { color: var(--red-deep); }
+  @media (min-width: 900px) { h1 .line { white-space: nowrap; } }
+  .lede { font-size: 20px; line-height: 1.55; margin: 0 0 36px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .stat { background: var(--warm-1); border-top: 3px solid var(--red); padding: 20px 20px 22px; }
+  .stat .v { font-family: var(--serif); font-weight: 600; font-size: 38px; line-height: 1.05; letter-spacing: -.01em; }
+  .stat .l { font-size: 15px; line-height: 1.4; color: var(--warm-3); margin-top: 8px; }
+
+  /* sections */
+  section { padding: 52px 0; border-top: 1px solid var(--warm-2); }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 28px; }
+  .why { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+  .why li { padding-left: 22px; border-left: 3px solid var(--red); }
+  .why strong { display: block; font-size: 19px; margin-bottom: 4px; }
+  .why .lab { font-family: var(--mono); font-weight: 500; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--red-deep); margin-right: 6px; }
+  .why p { margin: 0; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: var(--warm-1); padding: 26px 26px 28px; border-top: 3px solid var(--ink); }
+  .card h3 { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.25; margin: 0 0 12px; }
+  .card p { margin: 0; font-size: 17px; }
+
+  .q { padding: 26px 0; border-top: 1px solid var(--warm-2); display: grid; grid-template-columns: 56px 1fr; gap: 6px 18px; }
+  .q:first-of-type { border-top: 0; padding-top: 0; }
+  .q .n { font-family: var(--mono); font-size: 14px; color: var(--red-deep); padding-top: 8px; }
+  .q h3 { font-family: var(--serif); font-weight: 600; font-size: 23px; line-height: 1.25; margin: 0 0 10px; }
+  .q p { margin: 0 0 12px; }
+  .fork { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+  .fork li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; }
+  .fork .tag { font-family: var(--mono); font-size: 13px; font-weight: 500; background: var(--ink); color: var(--paper); width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center; margin-top: 2px; }
+  .impact { color: var(--warm-3); font-size: 17px; }
+
+  .closing { font-family: var(--serif); font-size: 24px; line-height: 1.4; margin: 0; }
+  .contact { display: flex; flex-wrap: wrap; gap: 14px 28px; font-family: var(--mono); font-size: 15px; margin-top: 28px; }
+  footer { border-top: 1px solid var(--warm-2); padding: 22px 0 40px; font-family: var(--mono); font-size: 13px; color: var(--warm-3); }
+
+  @media (max-width: 899px) {
+    .stats { grid-template-columns: 1fr 1fr; }
+    .cards { grid-template-columns: 1fr; }
+    .hero { padding-top: 44px; }
+  }
+  @media (max-width: 600px) {
+    body { font-size: 17px; }
+    .wrap { padding: 0 20px; }
+    .top .who { font-size: 11px; }
+    .lede { font-size: 18px; }
+    .stat .v { font-size: 30px; }
+    .q { grid-template-columns: 1fr; }
+    .q .n { padding-top: 0; }
+    h2 { font-size: 26px; }
+    .closing { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ---------------- render logic: do not edit for content changes ---------------- */
+(function () {
+  const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const md = s => esc(s).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  const C = CONFIG;
+  document.title = C.pageTitle;
+
+  const stats = C.hero.stats.map(s => `<div class="stat"><div class="v">${esc(s.value)}</div><div class="l">${esc(s.label)}</div></div>`).join("");
+  const why = C.why.items.map(i => `<li><strong><span class="lab">${esc(i.label)}:</span>${esc(i.claim)}</strong><p>${md(i.text)}</p></li>`).join("");
+  const cards = C.bring.cards.map(c => `<div class="card"><h3>${esc(c.title)}</h3><p>${md(c.text)}</p></div>`).join("");
+  const qs = C.questions.items.map((q, i) => `
+    <div class="q">
+      <div class="n">0${i + 1}</div>
+      <div>
+        <h3>${esc(q.title)}</h3>
+        <p>${md(q.anchor)}</p>
+        <ul class="fork">${q.fork.map(f => `<li><span class="tag">${esc(f.tag)}</span><span>${md(f.text)}</span></li>`).join("")}</ul>
+        <p class="impact">${md(q.impact)}</p>
+      </div>
+    </div>`).join("");
+
+  document.getElementById("app").innerHTML = `
+    <header class="top"><div class="wrap">
+      <div class="who"><b>${esc(C.company)}</b> &middot; ${esc(C.role)}</div>
+      <a class="resume-link" href="${esc(C.resume.file)}" target="_blank" rel="noopener">${esc(C.resume.label)}</a>
+    </div></header>
+    <main>
+      <div class="wrap">
+        <div class="hero">
+          <p class="eyebrow">${esc(C.hero.eyebrow)}</p>
+          <h1>${C.hero.headline.map(l => `<span class="line">${esc(l)}</span>`).join("")}</h1>
+          <p class="lede">${esc(C.hero.lede)}</p>
+          <div class="stats">${stats}</div>
+        </div>
+        <section><h2>${esc(C.why.title)}</h2><ul class="why">${why}</ul></section>
+        <section><h2>${esc(C.bring.title)}</h2><div class="cards">${cards}</div></section>
+        <section><h2>${esc(C.questions.title)}</h2>${qs}</section>
+        <section>
+          <p class="closing">${md(C.closing)}</p>
+          <div class="contact">
+            <a href="${esc(C.contact.linkedin.url)}" target="_blank" rel="noopener">${esc(C.contact.linkedin.label)}</a>
+            <a href="${esc(C.contact.email.url)}">${esc(C.contact.email.label)}</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer><div class="wrap">${esc(C.footer)}</div></footer>`;
+})();
+</script>
+</body>
+</html>
