@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Product Lead, CodePath EDU</title>
+<meta name="description" content="Andy Trus: why CodePath EDU, what I'd bring, and the questions I'm sitting with.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#14213D; --muted:#4F5A70; --rule:#E3DED3;
+  --accent:#E8590C; --accent-ink:#B8430A; --teal:#0B7A75; --tint:#F3EFE7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* header */
+header.top{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.brand b{font-weight:500;color:var(--accent-ink)}
+.resume-link{font-family:"IBM Plex Mono",monospace;font-size:13px;border:1px solid var(--ink);padding:7px 14px;border-radius:999px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.resume-link:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{padding:72px 0 56px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 22px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.015em;margin:0 0 28px;font-size:clamp(26px,3.1vw,36px)}
+h1 span{display:block}
+h1 span.l2{color:var(--accent-ink)}
+@media(min-width:900px){h1 span{white-space:nowrap}}
+.hero p.lede{font-size:21px;line-height:1.55;margin:0 0 40px;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px 20px 18px;border-top:3px solid var(--accent)}
+.stat .n{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:36px;line-height:1.05;letter-spacing:-.02em}
+.stat .l{font-size:15px;line-height:1.4;color:var(--muted);margin-top:8px}
+
+/* sections */
+section.block{padding:56px 0;border-top:1px solid var(--rule)}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(26px,3.2vw,34px);line-height:1.15;letter-spacing:-.01em;margin:0 0 30px}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+
+ul.why{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+ul.why li{padding-left:22px;border-left:3px solid var(--teal)}
+ul.why strong{font-weight:600;color:var(--ink)}
+ul.why p{margin:0}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:26px 26px 24px}
+.card h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;line-height:1.25;margin:0 0 12px}
+.card p{margin:0;font-size:17px;line-height:1.58;color:#26324D}
+.card .tag{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent-ink);letter-spacing:.1em;margin-bottom:10px;display:block}
+
+.qs{display:grid;gap:22px}
+.q{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:12px;padding:24px 28px}
+.q h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;line-height:1.3;margin:0 0 12px}
+.q p{margin:0 0 12px;font-size:17px;line-height:1.6}
+.q p:last-child{margin-bottom:0}
+.q .fork{display:grid;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.q .fork li{font-size:17px;line-height:1.55;padding-left:30px;position:relative}
+.q .fork li b{position:absolute;left:0;top:0;font-family:"IBM Plex Mono",monospace;font-weight:500;color:var(--accent-ink)}
+.q .src{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+
+.closing{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,28px);line-height:1.35;font-weight:500;margin:0}
+
+.contact{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.contact a{font-family:"IBM Plex Mono",monospace;font-size:14px;border:1px solid var(--ink);color:var(--ink);padding:10px 18px;border-radius:999px;text-decoration:none}
+.contact a:hover{background:var(--ink);color:#fff}
+footer{padding:36px 0 56px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+
+@media(max-width:900px){
+  .stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .hero{padding:48px 0 40px}
+  .hero p.lede{font-size:19px}
+  .q{padding:20px}
+}
+@media(max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .wrap{padding:0 20px}
+  .brand{font-size:11px}
+}
+</style>
+</head>
+<body>
+
+<script>
+/* ============================================================
+   CONFIG: all content lives here. Never touch render logic.
+   Hiring entity per posting: CodePath (nonprofit). Role: Product Lead, CodePath EDU.
+   ============================================================ */
+const CONFIG = {
+  company: "CodePath",
+  role: "Product Lead, CodePath EDU",
+  eyebrow: "Product Lead, EDU · CodePath",
+  resume: "Andy_Trus_Resume_CodePath.pdf",
+  headline: ["Four times, I started with no playbook.", "Each time, I built the playbook, twice for higher ed faculty."],
+  hero: "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year platform that higher ed faculty adopt for their courses, serving 1M+ students. Leading it meant defining the direction, what good looks like, and the team to deliver it, as it did in each of my four starts, including products I took from zero to one.",
+  stats: [
+    { n: "0→1", l: "an assessment product line I spearheaded that placed 150K+ students into math courses" },
+    { n: "$100M+", l: "a year higher ed faculty platform, WebAssign, where I led product as Product Director" },
+    { n: "21%", l: "growth in the College Statistics line over three years, outpacing other company product lines" },
+    { n: "$2.75M", l: "annual savings from an AI content-review tool I led the launch of at McGraw Hill" }
+  ],
+  whyTitle: "Why this role, and why CodePath",
+  why: [
+    { label: "Outcomes to own",
+      body: "The role owns CodePath EDU end to end, sets its own priorities, and defines the scale metrics, like active instructors and instructor retention, with a direct line to the CEO. I want to drive those strategic outcomes and the case for institution-wide partnerships, not maintain a product someone else shaped." },
+    { label: "Higher ed faculty, with a go-to-market partner",
+      body: "The role owns the products faculty and administrators use, turns weekly conversations with them into a roadmap tied to adoption, retention, and growth, and works with Higher Education Partnerships on campus adoption and expansion. I have built for this audience at WebAssign and on College Statistics, and I know how faculty and departments adopt products from years of discovery and sales calls with them." },
+    { label: "Rethinking CS education for the AI era",
+      body: "CodePath puts Claude and Claude Code at the center of courses like Foundations of AI Engineering and AI Open-Source Capstone, a more thoughtful approach than adding AI features to an existing learning experience. I want to build the faculty product that helps that curriculum reach students at scale." },
+    { label: "A mission worth building for",
+      body: "CodePath's founders bet that building with technology is America's most powerful engine for economic mobility, and the work ties education to tangible career outcomes for students and institutions with historically less access to the tech industry." }
+  ],
+  bringTitle: "What I'd bring to the role",
+  bring: [
+    { tag: "01", title: "Go from zero to one, and write the playbook along the way",
+      body: "Four times in a row (Lulu, WebAssign, the Cengage Director role, and McGraw Hill), I started with no playbook to inherit and defined the direction, what good looks like, and the team to deliver it. At WebAssign, I spearheaded a 0→1 assessment product line that placed over 150K students into math courses, and I was promoted into a newly created role to set the vision for a $100M+ platform. At McGraw Hill, I was hired to start a new product team, where I defined acquisition, engagement, and retention KPIs and built dashboards that became the standard across K-12 product lines." },
+    { tag: "02", title: "Turn faculty and administrator conversations into a roadmap tied to adoption",
+      body: "As PM of a 9-person team on College Statistics at Cengage, I grew the product line 21% over three years, and I launched, under budget, a textbook that grew 40% by addressing market feedback. At WebAssign, I revamped how customer discovery, engineering, and sales worked together so that customer needs reached the roadmap and product releases reached the market." },
+    { tag: "03", title: "Build for busy instructors, and for how faculty actually adopt",
+      body: "Years of discovery and sales calls with higher ed faculty taught me how adoption works: instructors judge a product by the time it gives back, from course setup through the semester, and that experience decides whether they return next term. At WebAssign, I launched a course-setup tool that saved teachers thousands of hours, and Class Insights, an award-winning analytics suite where students practiced 1 million math and science problems within three months of launch. I also launched a data analysis tool that more than 80% of teachers agreed improved teaching and learning outcomes. Across several products at Cengage and McGraw Hill, I have done rostering and LTI integrations with learning management systems." },
+    { tag: "04", title: "Ship AI features faculty can trust, and use AI to move faster",
+      body: "At McGraw Hill, I led the launch of an internal AI tool that finds errors in math, science, and other assessment content, saving $2.75M a year in vendor review costs, and I built the eval set and measured prompt accuracy. I have also helped evaluate a third-party AI math product for student safety. To speed up my own team, I founded a committee that drove adoption of an AI prototyping tool for customer discovery, and I built a Rovo agent that raises the quality of PRDs." }
+  ],
+  questionsTitle: "Questions I'm sitting with",
+  questions: [
+    { title: "Who is CodePath EDU's real customer?",
+      body: ["CodePath says its center of gravity remains inside colleges and universities, and its courses come at no cost to institutions or to students. If neither pays, who does the product answer to: the faculty member whose time it has to earn, the university leaders who decide on institution-wide partnerships, or the employers who hire its alumni? When their needs conflict, whichever one wins shapes the roadmap."] },
+    { title: "When the tools shift mid-course, who absorbs the drift?",
+      body: ["Anthropic and CodePath are giving more than 20,000 students access to frontier AI tools, in courses like Applications of AI Engineering. If the tools shift mid-course, should CodePath ship versioned curriculum, should instructors adapt it, or should the Tech Fellows who support classrooms keep it current? The answer decides whether we measure fidelity to the curriculum or variance between sections."] },
+    { title: "What should a professor see in week six that says an AI-assisted course is working?",
+      body: ["In the fall of 2025, over 100 CodePath students piloted Claude Code by contributing to open-source projects like GitLab, Puter, and Dokploy. A department could ask whether students built it, understood it, or can do it alone. Which one leads the instructor's view is a product decision that is also a pedagogical claim."] },
+    { title: "If AI compresses the curve, where does the equity gap move?",
+      body: ["CodePath's CEO has said, “speed for some and not others just widens inequality,” and over 40% of CodePath students come from families earning under $50,000 a year. Should an AI-native course guarantee access to the tools, teach fundamentals first, or teach judging AI output from week one? Each implies measuring the gap between student groups, not the average."] }
+  ],
+  closing: "I'd welcome a conversation, especially about where my view might differ from yours, starting with whether the faculty member or the department is the real unit of adoption.",
+  contact: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/andy-trus" },
+    { label: "trus.productguy@gmail.com", href: "mailto:trus.productguy@gmail.com" }
+  ],
+  footer: "Built with Claude."
+};
+</script>
+
+<header class="top"><div class="wrap">
+  <div class="brand" id="brand"></div>
+  <a class="resume-link" id="resume" target="_blank" rel="noopener">Résumé ↗</a>
+</div></header>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow" id="eyebrow"></p>
+    <h1 id="headline"></h1>
+    <p class="lede" id="hero"></p>
+    <div class="stats" id="stats"></div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <h2 id="whyTitle"></h2>
+    <ul class="why" id="why"></ul>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <h2 id="bringTitle"></h2>
+    <div class="cards" id="bring"></div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <h2 id="qTitle"></h2>
+    <div class="qs" id="qs"></div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <p class="closing" id="closing"></p>
+    <div class="contact" id="contact"></div>
+  </div></section>
+</main>
+<footer><div class="wrap" id="footer"></div></footer>
+
+<script>
+/* render logic: do not edit for content changes */
+(function(){
+  const C = CONFIG, $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+  const link = ([t,h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  document.title = `Andy Trus · ${C.role}`;
+  $('brand').innerHTML = `<b>${esc(C.company)}</b> · ${esc(C.role)}`;
+  $('resume').href = C.resume;
+  $('eyebrow').textContent = C.eyebrow;
+  $('headline').innerHTML = `<span class="l1">${esc(C.headline[0])}</span><span class="l2">${esc(C.headline[1])}</span>`;
+  $('hero').textContent = C.hero;
+  $('stats').innerHTML = C.stats.map(s => `<div class="stat"><div class="n">${esc(s.n)}</div><div class="l">${esc(s.l)}</div></div>`).join('');
+  $('whyTitle').textContent = C.whyTitle;
+  $('why').innerHTML = C.why.map(w => `<li><p><strong>${esc(w.label)}:</strong> ${esc(w.body)}</p></li>`).join('');
+  $('bringTitle').textContent = C.bringTitle;
+  $('bring').innerHTML = C.bring.map(b => `<article class="card"><span class="tag">${esc(b.tag)}</span><h3>${esc(b.title)}</h3><p>${esc(b.body)}</p></article>`).join('');
+  $('qTitle').textContent = C.questionsTitle;
+  $('qs').innerHTML = C.questions.map(q => `<article class="q"><h3>${esc(q.title)}</h3>${q.body.map(p=>`<p>${esc(p)}</p>`).join('')}</article>`).join('');
+  $('closing').textContent = C.closing;
+  $('contact').innerHTML = C.contact.map(c => `<a href="${esc(c.href)}" target="_blank" rel="noopener">${esc(c.label)}</a>`).join('');
+  $('footer').textContent = C.footer;
+})();
+</script>
+</body>
+</html>
