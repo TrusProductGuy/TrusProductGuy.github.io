@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Director, Product · Teamworks</title>
+<meta name="description" content="Andy Trus's pitch for the Director, Product role at Teamworks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette from teamworks.com's own CSS variables */
+  --bg:#000; --surface:#1f1f22; --surface-2:#111; --border:#38383e;
+  --text:#fff; --muted:#c0c3cc; --dim:#7f8188;
+  --blue:#1a6aff; --blue-hi:#5b94ff; --violet:#8362cb; --cyan:#2cc3f2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(0,0,0,.88);backdrop-filter:blur(8px);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brand b{color:var(--text);font-weight:500}
+.resume-link{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;background:var(--blue);color:#fff;padding:9px 16px;border-radius:4px;white-space:nowrap}
+.resume-link:hover{background:#1558d9}
+.hero{padding:88px 0 72px;background:radial-gradient(900px 380px at 85% -10%,rgba(26,106,255,.28),transparent 70%),radial-gradient(600px 300px at 10% 110%,rgba(131,98,203,.18),transparent 70%)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:26px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(24px,4.6vw,52px);line-height:1.12;letter-spacing:-.015em;margin-bottom:30px}
+h1 span{display:block;text-wrap:balance}
+h1 span.l2{color:var(--blue-hi)}
+.hero p{font-size:20px;color:var(--muted);margin-bottom:44px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface-2);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:6px;padding:20px 20px 18px}
+.stat:nth-child(2){border-top-color:var(--violet)} .stat:nth-child(3){border-top-color:var(--cyan)}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:600;line-height:1.1}
+.stat .k{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.4}
+section{padding:72px 0;border-top:1px solid var(--border)}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin-bottom:34px}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.why{list-style:none;display:grid;gap:22px}
+.why li{padding-left:22px;border-left:3px solid var(--blue)}
+.why li:nth-child(even){border-left-color:var(--violet)}
+.why b{display:block;font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:4px}
+.why span{color:var(--muted)}
+a.inline{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(44,195,242,.5)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:28px}
+.card .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--blue-hi);margin-bottom:12px;letter-spacing:.1em}
+.card:nth-child(2) .n{color:var(--violet)} .card:nth-child(3) .n{color:var(--cyan)} .card:nth-child(4) .n{color:var(--blue-hi)}
+.card h3{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.25;font-weight:600;margin-bottom:12px}
+.card p{color:var(--muted);font-size:17px}
+.qs{display:grid;gap:20px}
+.q{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:24px 28px}
+.q h3{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:8px}
+.q p{color:var(--muted);font-size:17px}
+.closing{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.8vw,28px);line-height:1.4}
+.contact{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.04em}
+.contact a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(44,195,242,.4)}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){.hero{padding:56px 0 48px}.hero p{font-size:18px}body{font-size:17px}.brand{font-size:11px}.resume-link{font-size:11px;padding:8px 12px}.stat .v{font-size:32px}}
+</style>
+</head>
+<body>
+<script>
+/* ===== CONTENT: edit only this object ===== */
+const CONFIG = {
+  company: "Teamworks",
+  role: "Director, Product",
+  resume: "Andy_Trus_Resume_Teamworks.pdf",
+  eyebrow: "Director, Product · Teamworks",
+  headline1: "Acquisitions give you a portfolio.",
+  headline2: "I've led one platform of many products.",
+  heroParagraph: "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year platform serving 1M+ students across different product lines. Across B2B products, my career has been about helping people make better decisions from data, and at McGraw Hill, I shipped an AI tool that saves $2.75M a year. Teamworks needs that same instinct: one roadmap across products that began separately, with AI as the thread that ties them together.",
+  stats: [
+    { v: "$100M+", k: "a year platform I led product for at Cengage" },
+    { v: "$2.75M", k: "saved a year by an AI tool I shipped at McGraw Hill" },
+    { v: "21%", k: "growth in the Statistics line over three years, outpacing other Cengage lines" },
+    { v: "150K+", k: "students placed into math courses by a 0-to-1 assessment line" }
+  ],
+  whyTitle: "Why Teamworks and why this role",
+  why: [
+    { label: "Deciding what becomes shared platform and what stays specific", text: "I lived through Cengage acquiring WebAssign and later led the planning to fold Cengage's Chemistry offering into it, so I know the hard part is choosing what becomes shared and what stays specific. Making that call with PFF, SportLogiq, and Zelus data across football and hockey is the version I want to own." },
+    { label: "Deciding where an agent earns a GM's trust", text: "The posting points agents at opponent scouting and free agency, where a bad recommendation is expensive. At McGraw Hill, I built an evaluation set to prove AI was right before anyone relied on it, and I want to decide where an agent earns a coach's trust and where a traditional workflow serves better." },
+    { label: "League-wide deals, from the product side", text: "The posting pairs this role with GTM to win league-wide deals. I've spent my career on the product side of institution-wide B2B sales, joining sales calls and building the integrations institutions expect, and a league-wide deal is that same motion at a larger scale." },
+    { label: "A category built on the sports analytics I already follow", text: "I look at NFL PFF ratings every week and have followed KenPom, Sagarin, and Bart Torvik for years. At 15, I built an EA Sports NHL league that grew to 5,000 gamers, and my master's capstone, [[Blow the Whistle|Blow_the_Whistle_Capstone_Paper.pdf]], designed a vibrating watch that helped basketball referees make more consistent calls in testing with referees." }
+  ],
+  bringTitle: "What I'd bring to the role",
+  bring: [
+    { title: "Drive coherence across a portfolio of products", text: "As Product Director at Cengage, I led product for WebAssign and partnered with the product teams from Dev Math through Calculus, so one platform could grow every math business. Before that, as PM for College Statistics, I led a nine-person team across digital tools, content, and textbooks, and grew the line 21% over three years. I also led the strategy and planning to bring Cengage's Chemistry offering into WebAssign, so I know what consolidating products asks of users and teams." },
+    { title: "Ship AI where the AI is the product, and measure it", text: "At McGraw Hill, I led the launch of an internal AI tool that finds errors in math, science, and other assessment content, saving $2.75M a year in vendor review costs. I built an evaluation set and measured prompt accuracy before trusting it, and I helped evaluate a third-party AI math product for student safety, so I've seen an in-house build and a third-party product up close. I also build with AI daily: a Rovo agent that raises the quality of my team's PRDs, and a personal system that reviews my 1:1 notes against my coaching commitments." },
+    { title: "Lead PMs through change and build the operating model", text: "At McGraw Hill, I was hired to establish a new product team and operating model, and I now lead two PMs and four engineering teams aligned to OKRs. I joined WebAssign before Cengage acquired it in 2016, and as Product Director, I established new discovery and collaboration processes for the platform. Four times in a row (Lulu, WebAssign, Cengage, and McGraw Hill), I started with no playbook and built the strategy, process, and operating model. An Associate PM I mentored was promoted within a year." },
+    { title: "Build analytics that practitioners use to make decisions", text: "I launched Class Insights, an award-winning analytics suite that enabled students to practice 1M math and science problems within three months of launch, and a data analysis tool for College Statistics that more than 80% of teachers agreed improved teaching and learning outcomes. Teachers answer for outcomes and decide what to do with the data, much like a coach or a scouting director, so I design analytics around the decision a user has to make, not around the dashboard." }
+  ],
+  questionsTitle: "Questions I'm sitting with",
+  questions: [
+    { title: "Where does growth come from when everyone is already a customer?", text: "Teamworks says 100% of the NFL, NHL, and Division I athletic departments are customers. If an AI-first platform has to grow from there, the fork is raising what each customer pays, winning league-wide deals, or expanding into more leagues and international markets. Which of those a company bets on first changes how it prices, packages, and sequences what ships." },
+    { title: "How do you package a platform for customers who bought the pieces?", text: "Teamworks says several acquisitions put it in position to build a unified, AI-first platform. Customers who bought those products one at a time are now being asked to see them as one. A bundle can simplify the story while compressing what each product earned, and staying modular protects revenue while weakening the platform pitch. Which risk is smaller decides whether the platform is sold as a bundle or earned one module at a time." },
+    { title: "Whose edge is a model that learns from every customer?", text: "Teamworks serves 100% of the NFL, NHL, and Division I athletic departments. If a model improves from workflows across all of them, trust may depend on whether a team's own preparation stays its own. Where the line sits between platform-level learning and a team's private edge decides what ships as shared and what stays walled off." }
+    ,{ title: "How does a front office know the AI paid off?", text: "Teamworks says its solutions help teams recruit smarter, train better, stay compliant, and win. If winning is too noisy and slow to credit to any one tool, a customer weighing an AI platform needs proof of value that arrives sooner. Whether the leading signal is hours saved, better evaluations, or decisions changed decides what the platform measures, shows back to customers, and promises." }
+  ],
+  closing: "I'd welcome a conversation about where Teamworks draws the line between platform and product, and where my view might differ from yours.",
+  linkedin: "https://www.linkedin.com/in/andy-trus",
+  linkedinLabel: "linkedin.com/in/andy-trus",
+  email: "trus.productguy@gmail.com",
+  footer: "Built with Claude, guided by my judgment."
+};
+/* ===== RENDER: do not edit for content changes ===== */
+(function(){
+  const C = CONFIG, el = (h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+  const esc = s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const rich = s=>esc(s).replace(/\[\[([^|]+)\|([^\]]+)\]\]/g,'<a class="inline" href="$2" target="_blank" rel="noopener">$1</a>');
+  document.title = `Andy Trus · ${C.role} · ${C.company}`;
+  const html = `
+  <header class="top"><div class="wrap">
+    <div class="brand"><b>${esc(C.role)}</b> · ${esc(C.company)}</div>
+    <a class="resume-link" href="${C.resume}" target="_blank" rel="noopener">Résumé (PDF)</a>
+  </div></header>
+  <main>
+  <div class="hero"><div class="wrap">
+    <div class="eyebrow">${esc(C.eyebrow)}</div>
+    <h1><span class="l1">${esc(C.headline1)}</span><span class="l2">${esc(C.headline2)}</span></h1>
+    <p>${esc(C.heroParagraph)}</p>
+    <div class="stats">${C.stats.map(s=>`<div class="stat"><div class="v">${esc(s.v)}</div><div class="k">${esc(s.k)}</div></div>`).join('')}</div>
+  </div></div>
+  <section><div class="wrap"><div class="tag">Motivation</div><h2>${esc(C.whyTitle)}</h2>
+    <ul class="why">${C.why.map(w=>`<li><b>${esc(w.label)}</b><span>${rich(w.text)}</span></li>`).join('')}</ul></div></section>
+  <section><div class="wrap"><div class="tag">Evidence</div><h2>${esc(C.bringTitle)}</h2>
+    <div class="cards">${C.bring.map((b,i)=>`<div class="card"><div class="n">0${i+1}</div><h3>${esc(b.title)}</h3><p>${esc(b.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><div class="tag">Thinking</div><h2>${esc(C.questionsTitle)}</h2>
+    <div class="qs">${C.questions.map(q=>`<div class="q"><h3>${esc(q.title)}</h3><p>${esc(q.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><p class="closing">${esc(C.closing)}</p>
+    <div class="contact"><a href="${C.linkedin}" target="_blank" rel="noopener">${esc(C.linkedinLabel)}</a><a href="mailto:${C.email}">${esc(C.email)}</a></div></div></section>
+  </main>
+  <footer><div class="wrap">${esc(C.footer)}</div></footer>`;
+  document.body.insertAdjacentHTML('afterbegin', html);
+})();
+</script>
+</body>
+</html>
