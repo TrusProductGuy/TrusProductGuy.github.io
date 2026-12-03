@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Group Product Manager, Investor Experience · YipitData</title>
+<meta name="description" content="Andy Trus's pitch for the Group Product Manager, Investor Experience role at YipitData.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette is a neutral navy/teal placeholder: YipitData's own CSS could not be read (browser not connected) */
+  --bg:#0A1020; --surface:#141D33; --surface-2:#0F1729; --border:#26334F;
+  --text:#F3F6FB; --muted:#B8C2D6; --dim:#7D8AA6;
+  --blue:#2FB8A8; --blue-hi:#5ED6C6; --violet:#6F8DFF; --cyan:#7FB0FF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(10,16,32,.9);backdrop-filter:blur(8px);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brand b{color:var(--text);font-weight:500}
+.resume-link{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;background:var(--blue);color:#06201D;padding:9px 16px;border-radius:4px;white-space:nowrap}
+.resume-link:hover{background:#27a092}
+.hero{padding:88px 0 72px;background:radial-gradient(900px 380px at 85% -10%,rgba(47,184,168,.24),transparent 70%),radial-gradient(600px 300px at 10% 110%,rgba(111,141,255,.16),transparent 70%)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:26px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(24px,4.6vw,52px);line-height:1.12;letter-spacing:-.015em;margin-bottom:30px}
+h1 span{display:block;text-wrap:balance}
+h1 span.l2{color:var(--blue-hi)}
+.hero p{font-size:20px;color:var(--muted);margin-bottom:44px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface-2);border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:6px;padding:20px 20px 18px}
+.stat:nth-child(2){border-top-color:var(--violet)} .stat:nth-child(3){border-top-color:var(--cyan)}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:600;line-height:1.1}
+.stat .k{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.4}
+section{padding:72px 0;border-top:1px solid var(--border)}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin-bottom:34px}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.why{list-style:none;display:grid;gap:22px}
+.why li{padding-left:22px;border-left:3px solid var(--blue)}
+.why li:nth-child(even){border-left-color:var(--violet)}
+.why b{display:block;font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:4px}
+.why span{color:var(--muted)}
+a.inline{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(127,176,255,.5)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:28px}
+.card .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--blue-hi);margin-bottom:12px;letter-spacing:.1em}
+.card:nth-child(2) .n{color:var(--violet)} .card:nth-child(3) .n{color:var(--cyan)} .card:nth-child(4) .n{color:var(--blue-hi)}
+.card h3{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.25;font-weight:600;margin-bottom:12px}
+.card p{color:var(--muted);font-size:17px}
+.qs{display:grid;gap:20px}
+.q{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:24px 28px}
+.q h3{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:8px}
+.q p{color:var(--muted);font-size:17px}
+.closing{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.8vw,28px);line-height:1.4}
+.contact{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.04em}
+.contact a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(127,176,255,.4)}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){.hero{padding:56px 0 48px}.hero p{font-size:18px}body{font-size:17px}.brand{font-size:11px}.resume-link{font-size:11px;padding:8px 12px}.stat .v{font-size:32px}}
+</style>
+</head>
+<body>
+<script>
+/* ===== CONTENT: edit only this object ===== */
+const CONFIG = {
+  company: "YipitData",
+  role: "Group Product Manager, Investor Experience",
+  resume: "Andy_Trus_Resume_YipitData.pdf",
+  eyebrow: "Group Product Manager, Investor Experience · YipitData",
+  headline1: "Great data wins the first login.",
+  headline2: "I've led a platform people return to.",
+  heroParagraph: "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year platform serving 1M+ students, and launched analytics that helped teachers decide what to do next. Across B2B products, my career has been about helping people make better decisions from data, and at McGraw Hill, I led the launch of an AI tool that saves $2.75M a year. That is the foundation I'd bring to making YipitData's research, dashboards, and data feel like one portal investors trust.",
+  stats: [
+    { v: "$100M+", k: "a year platform I led product for at Cengage" },
+    { v: "$2.75M", k: "saved a year by an AI tool I led the launch of at McGraw Hill" },
+    { v: "1M", k: "problems practiced within three months of launching Class Insights, an award-winning analytics suite" },
+    { v: "1,000+", k: "conversations with faculty and teachers across user research, conferences, and sales calls" }
+  ],
+  whyTitle: "Why YipitData and why this role",
+  why: [
+    { label: "Owning the front door to a data company", text: "The portal is where investors first meet YipitData and where they return most. I've spent my career on platforms where the everyday experience is the product." },
+    { label: "Making research, dashboards, and feeds feel like one product", text: "YipitData offers analyst-written research, dashboards, datafiles, feeds, AI agents, and MCPs. It's the same coherence problem I worked on across Cengage's math products on WebAssign." },
+    { label: "AI where accuracy decides trust", text: "YipitData promises data \"powered by real transactions, not model outputs,\" and now puts its research inside AI tools. At McGraw Hill, I built an evaluation set to prove an AI tool right before anyone relied on it, and I want to set that bar for investors." },
+    { label: "Discovery with professional users", text: "I've joined customer and sales conversations for 14 years, and I'm happiest in the room with people who make decisions from data. A role that starts with investors' workflows is the work I want." },
+    { label: "A team of PMs to grow, with hands in the work", text: "I manage two PMs today and still step into the details. A player-coach role at a company that sells to investors and corporations is the next step I'm looking for." }
+  ],
+  bringTitle: "What I'd bring to the role",
+  bring: [
+    { title: "Run discovery with professional users, and trace bets back to it", text: "For 14 years, I've led discovery directly with customers and often joined sales calls, with more than 1,000 conversations with faculty and teachers across user research, conferences, and sales calls. At WebAssign, I revamped team processes across customer discovery, engineering and sales collaboration, stakeholder communication, and go-to-market. At McGraw Hill, I founded a committee to drive adoption of an AI prototyping tool across K-12, so teams could test ideas with customers sooner." },
+    { title: "Make dense data easy to act on, as one experience", text: "I launched Class Insights, an award-winning analytics suite that enabled students to practice 1M math and science problems within three months of launch, and a data analysis tool for College Statistics that more than 80% of teachers agreed improved teaching and learning outcomes. As Product Director, I partnered with the product teams from Dev Math through Calculus so one platform could grow every math business, and I led the strategy and planning to fold Cengage's Chemistry offering into WebAssign. I trained in HCI (MS, Indiana University) and began as an interaction designer, so I review craft as closely as roadmaps." },
+    { title: "Ship AI with evaluation and cost in view", text: "I led the launch of an internal AI tool that finds errors in math, science, and other assessment content, saving $2.75M a year in vendor review costs. I built an evaluation set and measured prompt accuracy before trusting it, and I helped evaluate a third-party AI math product for student safety. I also build with AI daily, including a Rovo agent that raises the quality of my team's PRDs." },
+    { title: "Lead PMs and instrument the product", text: "At McGraw Hill, I was hired to establish a new product team and operating model, and I now lead two PMs and four engineering teams aligned to OKRs. I defined the acquisition, engagement, and retention KPIs and built the dashboards that became the standard across McGraw Hill's K-12 product lines, then used AI to automate much of building them. Both Associate PMs I've mentored have been promoted." }
+  ],
+  questionsTitle: "Questions I'm sitting with",
+  questions: [
+    { title: "If the answer arrives inside an investor's AI tool, what is the portal for?", text: "YipitData's Research & Metrics MCP lets investors search reports with natural-language questions \"instead of digging through emails or portal links.\" The portal could become the home of analyst judgment and context, the place that governs access, or one front end among several. Which one YipitData bets on decides whether the portal measures visits, questions answered, or decisions supported." },
+    { title: "When every report is searchable anywhere, what does a seat buy?", text: "The MCP page says users only reach the reports, key metrics, and products their account is entitled to. If AI tools make that content easy to reach from anywhere, the fork is pricing by product, by seat, or by usage. That choice shapes how the portal is packaged and what it has to prove at renewal." },
+    { title: "Is the portal one customer or several?", text: "YipitData's investor page lists analyst-written research, interactive dashboards, datafiles, programmatic feeds, AI agents, and MCPs as ways to engage. A reader of research and a team ingesting a feed may want different things. One shared home, separate front doors, or a shared system underneath would each change what gets built and what \"daily use\" means." }
+  ],
+  closing: "I'd welcome a conversation about what the portal is for as more research work moves into AI tools, and where my view might differ from yours.",
+  linkedin: "https://www.linkedin.com/in/andy-trus",
+  linkedinLabel: "linkedin.com/in/andy-trus",
+  email: "trus.productguy@gmail.com",
+  footer: "Built with Claude, guided by my judgment."
+};
+/* ===== RENDER: do not edit for content changes ===== */
+(function(){
+  const C = CONFIG, el = (h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+  const esc = s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const rich = s=>esc(s).replace(/\[\[([^|]+)\|([^\]]+)\]\]/g,'<a class="inline" href="$2" target="_blank" rel="noopener">$1</a>');
+  document.title = `Andy Trus · ${C.role} · ${C.company}`;
+  const html = `
+  <header class="top"><div class="wrap">
+    <div class="brand"><b>${esc(C.role)}</b> · ${esc(C.company)}</div>
+    <a class="resume-link" href="${C.resume}" target="_blank" rel="noopener">Résumé (PDF)</a>
+  </div></header>
+  <main>
+  <div class="hero"><div class="wrap">
+    <div class="eyebrow">${esc(C.eyebrow)}</div>
+    <h1><span class="l1">${esc(C.headline1)}</span><span class="l2">${esc(C.headline2)}</span></h1>
+    <p>${esc(C.heroParagraph)}</p>
+    <div class="stats">${C.stats.map(s=>`<div class="stat"><div class="v">${esc(s.v)}</div><div class="k">${esc(s.k)}</div></div>`).join('')}</div>
+  </div></div>
+  <section><div class="wrap"><div class="tag">Motivation</div><h2>${esc(C.whyTitle)}</h2>
+    <ul class="why">${C.why.map(w=>`<li><b>${esc(w.label)}</b><span>${rich(w.text)}</span></li>`).join('')}</ul></div></section>
+  <section><div class="wrap"><div class="tag">Evidence</div><h2>${esc(C.bringTitle)}</h2>
+    <div class="cards">${C.bring.map((b,i)=>`<div class="card"><div class="n">0${i+1}</div><h3>${esc(b.title)}</h3><p>${esc(b.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><div class="tag">Thinking</div><h2>${esc(C.questionsTitle)}</h2>
+    <div class="qs">${C.questions.map(q=>`<div class="q"><h3>${esc(q.title)}</h3><p>${esc(q.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><p class="closing">${esc(C.closing)}</p>
+    <div class="contact"><a href="${C.linkedin}" target="_blank" rel="noopener">${esc(C.linkedinLabel)}</a><a href="mailto:${C.email}">${esc(C.email)}</a></div></div></section>
+  </main>
+  <footer><div class="wrap">${esc(C.footer)}</div></footer>`;
+  document.body.insertAdjacentHTML('afterbegin', html);
+})();
+</script>
+</body>
+</html>
