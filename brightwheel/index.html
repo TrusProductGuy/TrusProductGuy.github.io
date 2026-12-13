@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Director, New Initiatives · brightwheel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1E2549;
+  --blue:#5463D6;
+  --blue-dark:#37458A;
+  --blue-bright:#6476FF;
+  --tint:#EEF1FF;
+  --ink:#18181D;
+  --muted:#5C5E6A;
+  --line:#DDE1F5;
+  --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+/* header */
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.hbar .who{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.hbar .who b{font-weight:500;color:var(--blue)}
+.resume{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em;text-decoration:none;color:#fff;background:var(--blue);padding:9px 16px;border-radius:999px;white-space:nowrap}
+.resume:hover{background:var(--blue-dark)}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:84px 0 76px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#AEB8FF;margin-bottom:26px}
+h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(25px,4.2vw,44px);line-height:1.14;letter-spacing:-.015em;margin-bottom:30px}
+h1 span{display:block}
+h1 span.l2{color:#AEB8FF;font-weight:400;font-style:italic}
+.hero p.lead{font-size:20px;line-height:1.6;color:#E3E7FF;margin-bottom:46px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:22px 20px}
+.stat .n{font-family:'Fraunces',serif;font-weight:600;font-size:38px;line-height:1.05;color:#fff}
+.stat .t{font-size:15.5px;line-height:1.4;color:#C9D0FF;margin-top:10px}
+
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--tint)}
+.label{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:var(--navy);margin-bottom:34px;letter-spacing:-.01em}
+
+.why{list-style:none;display:grid;gap:0}
+.why li{display:grid;grid-template-columns:260px 1fr;gap:28px;padding:22px 0;border-top:1px solid var(--line)}
+.why li:last-child{border-bottom:1px solid var(--line)}
+.why .k{font-family:'Fraunces',serif;font-weight:600;font-size:20px;line-height:1.3;color:var(--navy)}
+.why .v{color:#2A2C36}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:28px 28px 26px}
+.card h3{font-family:'Fraunces',serif;font-weight:600;font-size:21px;line-height:1.3;color:var(--navy);margin-bottom:12px}
+.card p{font-size:17px;color:#2A2C36}
+
+.qs{display:grid;gap:18px}
+.q{border-left:4px solid var(--blue-bright);padding:6px 0 6px 24px}
+.q h3{font-family:'Fraunces',serif;font-weight:600;font-size:21px;line-height:1.3;color:var(--navy);margin-bottom:8px}
+.q p{font-size:17.5px;color:#2A2C36}
+
+.closing{background:var(--navy);color:#fff;padding:64px 0}
+.closing p{font-family:'Fraunces',serif;font-size:clamp(22px,2.8vw,30px);line-height:1.4;font-weight:400}
+.contact{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.contact a{font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.03em;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.4);padding:11px 20px;border-radius:999px}
+.contact a:hover{background:var(--blue);border-color:var(--blue)}
+footer{background:#14193A;color:#9AA3D9;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.04em;padding:22px 0}
+
+@media (max-width:860px){
+  .stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .why li{grid-template-columns:1fr;gap:6px}
+  .hero{padding:56px 0 52px}
+  body{font-size:17px}
+  .hero p.lead{font-size:18px}
+  .hbar .who{font-size:11px}
+}
+@media (max-width:520px){
+  h1 span{display:inline}
+  h1 span.l2::before{content:' '}
+  .stat .n{font-size:30px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap hbar"><div class="who" id="who"></div><a class="resume" id="resume" href="#" target="_blank" rel="noopener">Résumé (PDF)</a></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div class="eyebrow" id="eyebrow"></div>
+  <h1 id="headline"></h1>
+  <p class="lead" id="lead"></p>
+  <div class="stats" id="stats"></div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="label">Motivation</div>
+  <h2 id="whyTitle"></h2>
+  <ul class="why" id="why"></ul>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="label">Evidence</div>
+  <h2>What I'd bring to the role</h2>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">Thinking</div>
+  <h2>Questions I'm sitting with</h2>
+  <div class="qs" id="qs"></div>
+</div></section>
+
+<div class="closing"><div class="wrap">
+  <p id="closing"></p>
+  <div class="contact" id="contact"></div>
+</div></div>
+</main>
+<footer><div class="wrap" id="footer"></div></footer>
+
+<script>
+/* ============ CONFIG: all content lives here ============ */
+const CONFIG = {
+  name: "Andy Trus",
+  company: "brightwheel",
+  role: "Director, New Initiatives",
+  resume: "Andy_Trus_Resume_brightwheel.pdf",
+  eyebrow: "Director, New Initiatives · brightwheel",
+  headline: [
+    "brightwheel has the trust. Next, the bets.",
+    "Four times, I started with no playbook."
+  ],
+  lead: "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year learning and testing platform serving 1M+ students, and earlier I spearheaded a new assessment product line from zero. Across 15 years in product, 14 of them in EdTech, I've built B2B products that sell into institutions, and each time I had to build the strategy, the process, and the operating model along with the product. A new initiative at brightwheel needs someone who has done that before: defines the problem, ships a first version, and puts numbers on whether it worked.",
+  stats: [
+    { n: "150K+", t: "students placed into math courses by a 0-to-1 assessment line I spearheaded" },
+    { n: "$2.75M", t: "saved by an AI content-review tool I shipped at McGraw Hill" },
+    { n: "21%", t: "growth in the Statistics product line over three years, ahead of other lines" },
+    { n: "1M+", t: "problems practiced within three months of launching Class Insights, an award-winning analytics suite for kids" }
+  ],
+  whyTitle: "Why brightwheel and why this role",
+  why: [
+    { k: "Zero to one is where I do my best work", v: "In 2026, brightwheel launched embedded financing on top of the tuition payments it already runs. From a placement product at WebAssign to a developmental math product for struggling students, I'm most energized starting new lines for a customer base that already trusts the product, with room to expand as the bet works." },
+    { k: "AI aimed at the director's desk", v: "The admin assistant promises answers about a program without digging through reports. I've used AI to change how my own team works, and I'd want to build that for the people who run a center." },
+    { k: "Back-to-school, at the very start of education", v: "Brightwheel's vision is high quality early education for every child, and back-to-school is when so many programs and families begin again. I've spent my whole career in EdTech planning around that season, and I'd love to bring that instinct to the first years of a child's education." },
+    { k: "A company that ships and keeps moving", v: "Brightwheel cut provider onboarding to one day from up to a week at peak season, and it put CRM and enrollment forecasting in front of customers as betas. I want to work where a first version meets real customers quickly and the numbers decide what happens next." }
+  ],
+  cards: [
+    { t: "Start from zero and build the product",
+      b: "At WebAssign, I spearheaded a new assessment product line from nothing, and it placed over 150K students into math courses. I also led the creation of a 0-to-1 developmental math product to support struggling students, building growth mindset content and gamification into it to drive habits, motivation, and engagement. Separately, I re-imagined Mastery Learning to win share in new customer segments." },
+    { t: "Build the operating model before the resources exist",
+      b: "Four roles in a row (Lulu, WebAssign, Cengage Director, McGraw Hill), I had to create the strategy, process, and operating model myself. At WebAssign, I revamped how the team handled customer discovery, engineering and sales collaboration, and go-to-market, and the platform grew about 10% year over year." },
+    { t: "Use AI to change how the work gets done",
+      b: "At McGraw Hill, I shipped an AI content-review tool that saved $2.75M. To raise PRD quality across my team, I built an internal Rovo agent, and I built a personal AI system that grades my own management effectiveness from my 1:1 notes and coaching commitments." },
+    { t: "Grow a product line by seeing launches through",
+      b: "For the Statistics line, I drove 21% growth over three years, well ahead of the company's other product lines. One launch shows the full arc: I identified the need for a data-analysis tool, hired the team to build it, and saw it through a successful pilot and go-to-market, and more than 80% of teachers agreed it improved teaching and learning." }
+  ],
+  questions: [
+    { t: "Does the next dollar come from deeper programs or new ones?",
+      b: "Brightwheel started by charging providers a subscription, later added tuition payments, and now speaks to everyone from in-home providers to multisite centers to government and network partners. If a new bet had to choose between earning more from programs already on brightwheel and reaching a kind of program it serves less today, which compounds faster? What would you need to see to know?" },
+    { t: "Do providers pay to get time back, bring money in, or lower risk?",
+      b: "Brightwheel's headline promises more time with children and less time on admin, while its own billing pages note that tuition is a preschool's primary revenue source and that late payments hit payroll and operations. A provider running on those margins weighs every new purchase against all three. Which one earns a yes fastest, and does the answer change between an owner-operator and a multisite director?" },
+    { t: "What would a new bet have to avoid to protect the trust brightwheel has built?",
+      b: "Brightwheel describes itself as trusted by millions of educators and families every day. Every new bet draws on that trust, and some could spend it faster than they earn it. Where is the line between a bet that extends the trust and one that borrows against it, and how would you spot it before crossing it?" }
+  ],
+  closing: "This is how I think about building what comes next at brightwheel, and I'd welcome a conversation about where to start.",
+  linkedin: "https://www.linkedin.com/in/andy-trus",
+  email: "trus.productguy@gmail.com",
+  footer: "Built with Claude, guided by my judgment."
+};
+/* ============ render logic (do not edit for content changes) ============ */
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+$('who').innerHTML = `<b>${esc(CONFIG.name)}</b> · ${esc(CONFIG.role)} · ${esc(CONFIG.company)}`;
+$('resume').href = CONFIG.resume;
+$('eyebrow').textContent = CONFIG.eyebrow;
+$('headline').innerHTML = CONFIG.headline.map((l,i)=>`<span class="l${i+1}">${esc(l)}</span>`).join('');
+$('lead').textContent = CONFIG.lead;
+$('stats').innerHTML = CONFIG.stats.map(s=>`<div class="stat"><div class="n">${esc(s.n)}</div><div class="t">${esc(s.t)}</div></div>`).join('');
+$('whyTitle').textContent = CONFIG.whyTitle;
+$('why').innerHTML = CONFIG.why.map(w=>`<li><div class="k">${esc(w.k)}</div><div class="v">${esc(w.v)}</div></li>`).join('');
+$('cards').innerHTML = CONFIG.cards.map(c=>`<div class="card"><h3>${esc(c.t)}</h3><p>${esc(c.b)}</p></div>`).join('');
+$('qs').innerHTML = CONFIG.questions.map(q=>`<div class="q"><h3>${esc(q.t)}</h3><p>${esc(q.b)}</p></div>`).join('');
+$('closing').textContent = CONFIG.closing;
+$('contact').innerHTML = `<a href="${CONFIG.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:${CONFIG.email}">${esc(CONFIG.email)}</a>`;
+$('footer').textContent = CONFIG.footer;
+</script>
+</body>
+</html>
