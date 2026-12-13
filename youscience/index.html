@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Director, Product · NCSI · LeagueApps</title>
+<meta name="description" content="Andy Trus's pitch for the Director, Product - NCSI role at LeagueApps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette read from youscience.com rendered styles: orchid #c15ab3, teal #3ec6c2, blue #3795df, navy #252c3a */
+  --bg:#f6f4f8; --surface:#fff; --border:#ded9e3;
+  --text:#252c3a; --muted:#444b5a; --dim:#6a7080;
+  --green:#a8429a; --lime:#3ec6c2; --blue:#3795df; --blue-deep:#1f6fb0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(246,244,248,.92);backdrop-filter:blur(8px);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brand b{color:var(--text);font-weight:500}
+.resume-link{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;background:var(--green);color:#fff;padding:9px 16px;border-radius:4px;white-space:nowrap}
+.resume-link:hover{background:#8a3380}
+.hero{padding:88px 0 72px;background:radial-gradient(900px 380px at 88% -10%,rgba(193,90,179,.22),transparent 70%),radial-gradient(600px 300px at 5% 115%,rgba(62,198,194,.18),transparent 70%)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:26px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(24px,4.2vw,46px);line-height:1.12;letter-spacing:-.015em;margin-bottom:30px}
+h1 span{display:block;text-wrap:balance}
+h1 span.l2{color:var(--green)}
+.hero p{font-size:20px;color:var(--muted);margin-bottom:44px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--green);border-radius:6px;padding:20px 20px 18px}
+.stat:nth-child(2){border-top-color:var(--blue)} .stat:nth-child(3){border-top-color:var(--lime)}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:600;line-height:1.1}
+.stat .k{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.4}
+section{padding:72px 0;border-top:1px solid var(--border)}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin-bottom:34px}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.why{list-style:none;display:grid;gap:22px}
+.why li{padding-left:22px;border-left:3px solid var(--green)}
+.why li:nth-child(even){border-left-color:var(--blue)}
+.why b{display:block;font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:4px}
+.why span{color:var(--muted)}
+a.inline{color:var(--blue-deep);text-decoration:none;border-bottom:1px solid rgba(31,111,176,.5)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:28px}
+.card .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--green);margin-bottom:12px;letter-spacing:.1em}
+.card:nth-child(2) .n{color:var(--blue-deep)} .card:nth-child(4) .n{color:var(--blue-deep)}
+.card h3{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.25;font-weight:600;margin-bottom:12px}
+.card p{color:var(--muted);font-size:17px}
+.qs{display:grid;gap:20px}
+.q{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:24px 28px}
+.q h3{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600;margin-bottom:8px}
+.q p{color:var(--muted);font-size:17px}
+.closing{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.8vw,28px);line-height:1.4}
+.contact{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.04em}
+.contact a{color:var(--blue-deep);text-decoration:none;border-bottom:1px solid rgba(31,111,176,.4)}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){.hero{padding:56px 0 48px}.hero p{font-size:18px}body{font-size:17px}.brand{font-size:11px}.resume-link{font-size:11px;padding:8px 12px}.stat .v{font-size:32px}}
+</style>
+</head>
+<body>
+<script>
+/* ===== CONTENT: edit only this object ===== */
+const CONFIG = {
+  company: "YouScience",
+  role: "Senior Director of Product Management",
+  resume: "Andy_Trus_Resume_YouScience.pdf",
+  eyebrow: "Senior Director of Product Management · YouScience",
+  headline1: "Students should know where they're strong.",
+  headline2: "I lead the K-12 assessments that show them.",
+  heroParagraph: "For 14+ years, I've built SaaS products that schools and institutions buy. Today, at McGraw Hill, I'm a player/coach in K-12: I manage two PMs and four engineering teams on digital assessments, and I still lead discovery, write specs, and build tools myself. Before that, as Product Director at Cengage, I led product for WebAssign, a learning and testing platform making $100M+ a year from 1M+ students. Brightpath asks for the same mix, with a roadmap shaped by state mandates and district buyers, the world I already work in.",
+  stats: [
+    { v: "$100M+", k: "a year platform I led product for at Cengage" },
+    { v: "150K+", k: "students placed into math courses by an assessment line I started from zero" },
+    { v: "21%", k: "growth in the College Statistics line over three years, outpacing other Cengage lines" },
+    { v: "10%", k: "consistent year-over-year revenue growth I drove for WebAssign" }
+  ],
+  whyTitle: "Why YouScience and why this role",
+  why: [
+    { label: "Discovering strengths, from a new angle", text: "Discovering aptitudes is where YouScience starts. My career has been about helping students find their strengths, through placement and analytics that show where they excel and where they need support, and I'd love to bring that to a new kind of strength." },
+    { label: "A company that says the uncomfortable part out loud", text: "YouScience's own annual report found 77% of graduates feel only moderately, slightly, or not at all prepared, even as completion rates rise. I'd rather build for a company that names the gap its product is meant to close." },
+    { label: "Aptitude data meeting curriculum", text: "The PLTW collaboration pairs YouScience's aptitude insights with hands-on STEM curriculum. I've worked on the loop where an assessment result leads to learning and then a retest, and I'd love to apply it to careers." },
+    { label: "A player/coach seat next to the founder", text: "I love leading teams and building operating models, and I want a role where I still build. This one pairs coaching a small PM team with hands-on discovery and specs, reporting to the CPO, who is also a founder, at a company that just named a new CEO." }
+  ],
+  bringTitle: "What I'd bring to the role",
+  bring: [
+    { title: "I've coached PMs while staying hands-on in discovery and go-to-market", text: "At McGraw Hill, I was hired to establish a new product team and operating model, then restructured it around OKRs to improve velocity and delivery predictability, and I coach two direct-report PMs. I stay in discovery myself: I've spent my career leading it directly with customers and often joining sales calls. At WebAssign, I revamped how discovery, engineering and sales collaboration, and go-to-market worked, and I gave webinars and wrote articles to maximize the impact of releases. At Cengage, my nine-person College Statistics team won Team of the Year Runner-Up out of 30 teams, and two Associate PMs I mentored were promoted, one within a year and one within two." },
+    { title: "I've worked across the whole Ed-Tech journey, from how students learn to how institutions buy", text: "Over 14+ years, I've worked across the full journey of an education product: how students learn, how teachers and institutions assess them, and how schools decide what to buy. I've led discovery with faculty, pitched the business case for new products, supported RFPs and sales requests, improved onboarding and course setup for teachers, and worked on retention. I've done it in higher ed and K-12, across math, statistics, and science, and across products from learning platforms to assessments to analytics. That range helps me see where in the journey a product wins or loses a student, a teacher, or a district." },
+    { title: "I've set roadmaps that hold up with institutions and their mandates", text: "At WebAssign, I aligned vision, strategy, and roadmap to balance customer needs with company goals, and I led the strategy and planning to fold a $15M+ Chemistry offering into a unified Math and Science platform, which addressed churn and cut the cost of maintaining two similar products. At McGraw Hill, I launched assessment grading capabilities that addressed a source of churn affecting millions of dollars in revenue, and I help authoring teams build item types aligned to state-wide assessments." },
+    { title: "I've used AI where it measurably improves the product", text: "At McGraw Hill, I led the launch of an internal AI tool that saved $2.75M by finding errors in assessment content, and I built an eval set to measure its prompt accuracy. I helped evaluate a third-party AI math product for student safety. I also founded a committee to drive adoption of an AI prototyping tool that speeds up and sharpens customer discovery, and I built an AI agent that raises the quality of my team's PRDs." }
+  ],
+  questionsTitle: "Questions I'm sitting with",
+  questions: [
+    { title: "Is an employer a Brightpath customer, a channel, or the proof?", text: "Nissan integrated YouScience's Aptitude & Career Discovery into its workforce strategy, and YouScience reports that advanced manufacturing enrollment grew 256% in one district. YouScience also sells a Workforce solution to employers. An employer could be a paying customer, a channel into more schools, or the proof that persuades districts to renew. Which role it plays decides whether Brightpath builds for employer buyers, for school partnerships, or for outcome reporting." },
+    { title: "Is aptitude data a feature of Brightpath or a layer other platforms embed?", text: "The PLTW collaboration describes bringing YouScience's aptitude-driven insights into PLTW's curriculum experience. Aptitude data could stay inside Brightpath, be licensed to partners like PLTW, or do both on different terms. The answer decides what gets built first: deeper planning tools, or interfaces that other products can rely on." },
+    { title: "What does the next state look like after Utah?", text: "Utah's Legislature funds Brightpath for every public and charter middle and high school in the state, covering 375,000 students across 449 schools and 41 districts. Another state could want the same through a statewide license, a platform tied to its own credential law, or a district-by-district sale backed by outcome proof. Which one wins decides whether the roadmap leans toward state policy alignment or toward district outcome evidence." }
+  ],
+  closing: "This is how I think about what comes next for Brightpath, and I'd welcome a conversation about how my Ed-Tech experience could help get it there.",
+  linkedin: "https://www.linkedin.com/in/andy-trus",
+  linkedinLabel: "linkedin.com/in/andy-trus",
+  email: "trus.productguy@gmail.com",
+  footer: "Built with Claude, guided by my judgment."
+};
+
+/* ===== RENDER: do not edit for content changes ===== */
+(function(){
+  const C = CONFIG, el = (h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+  const esc = s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const rich = s=>esc(s).replace(/\[\[([^|]+)\|([^\]]+)\]\]/g,'<a class="inline" href="$2" target="_blank" rel="noopener">$1</a>');
+  document.title = `Andy Trus · ${C.role} · ${C.company}`;
+  const html = `
+  <header class="top"><div class="wrap">
+    <div class="brand"><b>${esc(C.role)}</b> · ${esc(C.company)}</div>
+    <a class="resume-link" href="${C.resume}" target="_blank" rel="noopener">Résumé (PDF)</a>
+  </div></header>
+  <main>
+  <div class="hero"><div class="wrap">
+    <div class="eyebrow">${esc(C.eyebrow)}</div>
+    <h1><span class="l1">${esc(C.headline1)}</span><span class="l2">${esc(C.headline2)}</span></h1>
+    <p>${esc(C.heroParagraph)}</p>
+    <div class="stats">${C.stats.map(s=>`<div class="stat"><div class="v">${esc(s.v)}</div><div class="k">${esc(s.k)}</div></div>`).join('')}</div>
+  </div></div>
+  <section><div class="wrap"><div class="tag">Motivation</div><h2>${esc(C.whyTitle)}</h2>
+    <ul class="why">${C.why.map(w=>`<li><b>${esc(w.label)}</b><span>${rich(w.text)}</span></li>`).join('')}</ul></div></section>
+  <section><div class="wrap"><div class="tag">Evidence</div><h2>${esc(C.bringTitle)}</h2>
+    <div class="cards">${C.bring.map((b,i)=>`<div class="card"><div class="n">0${i+1}</div><h3>${esc(b.title)}</h3><p>${esc(b.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><div class="tag">Thinking</div><h2>${esc(C.questionsTitle)}</h2>
+    <div class="qs">${C.questions.map(q=>`<div class="q"><h3>${esc(q.title)}</h3><p>${esc(q.text)}</p></div>`).join('')}</div></div></section>
+  <section><div class="wrap"><p class="closing">${esc(C.closing)}</p>
+    <div class="contact"><a href="${C.linkedin}" target="_blank" rel="noopener">${esc(C.linkedinLabel)}</a><a href="mailto:${C.email}">${esc(C.email)}</a></div></div></section>
+  </main>
+  <footer><div class="wrap">${esc(C.footer)}</div></footer>`;
+  document.body.insertAdjacentHTML('afterbegin', html);
+})();
+</script>
+</body>
+</html>
