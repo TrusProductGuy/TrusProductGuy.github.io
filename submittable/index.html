@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Trus · Principal Product Manager, Submittable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script>
+/* ============================================================
+   CONFIG: all content lives here. Render logic below never changes
+   for content edits. "source" fields are for fact-checking only
+   and are not rendered.
+   ============================================================ */
+const CONFIG = {
+  company: "Submittable",
+  role: "Principal Product Manager",
+  resume: "Andy_Trus_Resume_Submittable.pdf",
+  eyebrow: "PRINCIPAL PRODUCT MANAGER · SUBMITTABLE",
+  headline: [
+    "Submittable helps people create more impact, faster.",
+    "I've built products for mission-driven teams."
+  ],
+  hero:
+    "For 14 years, I've built B2B products for mission-driven work in education, helping teachers and institutions do more with their time. " +
+    "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year platform, and I've stayed close to customers in nearly every role I've held. " +
+    "Today, at McGraw Hill, I lead and mentor PMs, and Submittable needs that same mix of customer insight, direction and PMs who grow.",
+  stats: [
+    { n: "$100M+", l: "a year, the B2B platform I led product for at Cengage" },
+    { n: "21%", l: "growth in a product line I led over three years" },
+    { n: "$2.75M", l: "saved by an AI content-review tool I shipped at McGraw Hill" },
+    { n: "150K+", l: "course placements made by a 0‑to‑1 product line I built" }
+  ],
+  whyTitle: "Why Submittable and why this role",
+  why: [
+    {
+      label: "More impact, faster, for the people doing mission work",
+      body: "Submittable's homepage promises \"Accelerating good work at great scale\" for government, corporations, foundations, nonprofits and universities. I've spent 14 years building products for teachers and institutions, where better tools mean more time for the mission, and I'd love to bring that to the people running these programs.",
+      source: "submittable.com homepage"
+    },
+    {
+      label: "A Principal role with product and organizational impact",
+      body: "The posting has the Principal PM setting strategy for a suite, leading multiple teams and their PMs, and planning go-to-market with Marketing, Sales and Support. That mix of product results, people leadership and a B2B go-to-market motion is what I want from my next role.",
+      source: "Greenhouse posting 6281424004"
+    },
+    {
+      label: "AI that keeps the reviewer in the decision",
+      body: "Smart Summary gives reviewers a short overview, and the reviewer still reads and scores. I've built an AI content-review tool, and I'd love to apply that same stance, AI that supports a person's judgment, to how funders decide.",
+      source: "submittable.com/ai"
+    },
+    {
+      label: "A chance to build the product culture alongside the executive team",
+      body: "Driving process changes across Product and Engineering is part of the role, and I see a real opportunity to build the product culture in collaboration with the executive leadership team. That's the work I want most.",
+      source: "Greenhouse posting 6281424004"
+    }
+  ],
+  bringTitle: "What I'd bring to the role",
+  bring: [
+    {
+      title: "I've built the vision, strategy and roadmap for product lines and the platform spanning them",
+      body: "As Product Director at Cengage, I led product for WebAssign, a $100M+ a year platform, and partnered with the product teams from Dev Math through Calculus on a platform strategy to grow every math business on it. I also led product for the Statistics line, which grew 21% over three years, and I led the strategy and planning for bringing Chemistry onto WebAssign. That work meant deciding what the platform does once and what each product does differently, well beyond running a single backlog."
+    },
+    {
+      title: "I've mentored and managed PMs while building the operating model around them",
+      body: "At Lulu, at WebAssign before its acquisition, as Product Director at Cengage, and now at McGraw Hill, I started without an inherited playbook and built the strategy, process and operating model from scratch. Each time, I defined what good looks like and helped the people around me grow into it. Today, I lead two PMs and coach each one toward their own growth."
+    },
+    {
+      title: "I've turned UX training into sharp customer insight, from discovery through go-to-market",
+      body: "I hold an MS in Human-Computer Interaction Design from Indiana University and worked in UX and interaction design at Pearson, so I treat gathering customer insight as a craft. I've led discovery directly with customers in nearly every role I've held. At Cengage, I identified the need for a Statistics data-analysis tool, hired the team to build it, and saw it through a successful pilot and go-to-market."
+    },
+    {
+      title: "I've put AI to work inside real workflows",
+      body: "At McGraw Hill, I shipped an AI content-review tool that finds errors in math assessment content, built the eval set to measure prompt accuracy, and saved $2.75M. I also built an internal Rovo agent that raises PRD quality across my team, and a personal AI system that grades my own management by reviewing my 1:1 notes and coaching commitments."
+    }
+  ],
+  questionsTitle: "Questions I'm sitting with",
+  questions: [
+    {
+      q: "If AI makes applying cheap, what are funders paying for?",
+      body: "Submittable's AI page says it doesn't currently prevent applicants from using AI, and Smart Summary gives reviewers a short overview before they read and score. If every application arrives polished, does the value of a platform move from collecting applications to helping a funder trust the decision, and how would that change what gets packaged and priced?",
+      source: "submittable.com/ai (\"Submittable doesn’t currently prevent applicants from using AI.\"; Smart Summary: \"The reviewer still reads and scores it.\")"
+    },
+    {
+      q: "Does a cooperative contract make government a channel, not just a market?",
+      body: "Submittable's Texas DIR contract lets it offer pricing and a tailored grant management solution to Texas state entities and other states in the DIR interstate cooperative agreement. If buying gets that easy, does government growth come from more agencies adopting one standard package, or from each agency needing something configured to its own program, and which should pricing be built around?",
+      source: "Business Wire release Jan 14, 2025 (20250114861617); impact.submittable.com/dir (DIR-CPO-5674, \"pre-negotiated rates\")"
+    },
+    {
+      q: "What happens when one customer serves thousands of sponsors?",
+      body: "Scholarship America says thousands of scholarship sponsors keep its scholarship design and management, and it selected Submittable as the technology behind its new platform. If a partner like that is a model to repeat, how does it change who Submittable sells to, and what has to be true of the product for the second partner to cost less to serve than the first?",
+      source: "scholarshipamerica.org blog, Oct 22, 2025"
+    }
+  ],
+  closing:
+    "This is how I think about helping Submittable's customers create more impact, faster, and I'd welcome a conversation about where my mission‑driven product experience could help.",
+  contact: {
+    linkedin: "https://www.linkedin.com/in/andy-trus",
+    linkedinLabel: "linkedin.com/in/andy-trus",
+    email: "trus.productguy@gmail.com"
+  },
+  footer: "Built with Claude, guided by my judgment."
+};
+</script>
+<style>
+:root{
+  --ink:#060f24; --coral:#fc5b30; --cream:#f6f2f0; --tan:#e2d6cf; --blue:#2e73eb; --gray:#69737f; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--tan);background:var(--cream)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.brand b{color:var(--coral);font-weight:500}
+.resume{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap}
+.resume:hover{background:var(--ink);color:var(--white)}
+.hero{padding:72px 0 56px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.12em;color:var(--coral);margin-bottom:22px;font-weight:500}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(27px,3.5vw,39px);line-height:1.15;letter-spacing:-.01em;margin-bottom:28px}
+h1 span{display:block;white-space:nowrap}
+h1 span+span{color:var(--coral)}
+.hero p{font-size:20px;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--ink);color:var(--white);border-radius:14px;padding:22px 20px}
+.stat .n{font-family:Fraunces,Georgia,serif;font-size:38px;font-weight:600;line-height:1.1;color:var(--coral)}
+.stat .l{font-size:15px;line-height:1.4;margin-top:8px;color:#d9dce3}
+section{padding:48px 0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:30px;line-height:1.2;margin-bottom:26px}
+.rule{height:1px;background:var(--tan);border:0}
+.why{display:grid;gap:0}
+.why .item{display:grid;grid-template-columns:330px 1fr;gap:32px;padding:20px 0;border-top:1px solid var(--tan)}
+.why .item:last-child{border-bottom:1px solid var(--tan)}
+.why .label{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;line-height:1.3}
+.why .body{font-size:17px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--white);border:1px solid var(--tan);border-radius:14px;padding:26px 26px 22px;border-top:4px solid var(--coral)}
+.card h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;line-height:1.3;margin-bottom:12px}
+.card p{font-size:16.5px}
+.qs{display:grid;gap:18px}
+.q{background:var(--ink);color:var(--white);border-radius:14px;padding:26px 28px}
+.q h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;line-height:1.3;margin-bottom:10px;color:var(--white)}
+.q p{color:#d9dce3;font-size:17px}
+.closing{font-family:Fraunces,Georgia,serif;font-size:24px;line-height:1.4;font-weight:400}
+.contact{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:14px}
+.contact a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--coral);padding-bottom:2px}
+.contact a:hover{color:var(--coral)}
+footer{padding:34px 0 48px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--gray);letter-spacing:.04em}
+@media(max-width:900px){
+  .stats{grid-template-columns:1fr 1fr}
+  .why .item{grid-template-columns:1fr;gap:8px}
+  .cards{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  h1 span{white-space:normal}
+  .hero{padding-top:48px}
+  .hero p{font-size:18px}
+  .brand{font-size:11px}
+  .closing{font-size:20px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand" id="brand"></div>
+  <a class="resume" id="resume" href="#">Résumé</a>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="headline"></h1>
+    <p id="hero"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <hr class="rule">
+  <section><h2 id="whyTitle"></h2><div class="why" id="why"></div></section>
+  <section><h2 id="bringTitle"></h2><div class="cards" id="bring"></div></section>
+  <section><h2 id="questionsTitle"></h2><div class="qs" id="questions"></div></section>
+  <hr class="rule">
+  <section>
+    <p class="closing" id="closing"></p>
+    <div class="contact" id="contact"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="footer"></div></footer>
+<script>
+(function(){
+  const C = CONFIG, $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  $("brand").innerHTML = esc(C.company) + " <b>/</b> " + esc(C.role);
+  $("resume").href = C.resume;
+  $("eyebrow").textContent = C.eyebrow;
+  $("headline").innerHTML = C.headline.map(l => "<span>" + esc(l) + "</span>").join("");
+  $("hero").textContent = C.hero;
+  $("stats").innerHTML = C.stats.map(s => '<div class="stat"><div class="n">' + esc(s.n) + '</div><div class="l">' + esc(s.l) + '</div></div>').join("");
+  $("whyTitle").textContent = C.whyTitle;
+  $("why").innerHTML = C.why.map(w => '<div class="item"><div class="label">' + esc(w.label) + '</div><div class="body">' + esc(w.body) + '</div></div>').join("");
+  $("bringTitle").textContent = C.bringTitle;
+  $("bring").innerHTML = C.bring.map(b => '<div class="card"><h3>' + esc(b.title) + '</h3><p>' + esc(b.body) + '</p></div>').join("");
+  $("questionsTitle").textContent = C.questionsTitle;
+  $("questions").innerHTML = C.questions.map(q => '<div class="q"><h3>' + esc(q.q) + '</h3><p>' + esc(q.body) + '</p></div>').join("");
+  $("closing").textContent = C.closing;
+  $("contact").innerHTML = '<a href="' + C.contact.linkedin + '">' + esc(C.contact.linkedinLabel) + '</a><a href="mailto:' + C.contact.email + '">' + esc(C.contact.email) + '</a>';
+  $("footer").textContent = C.footer;
+})();
+</script>
+</body>
+</html>
