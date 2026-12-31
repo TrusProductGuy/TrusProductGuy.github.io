@@ -56,6 +56,15 @@ nav select{flex:1;min-width:0;background:var(--card);color:var(--tx);border:1px 
 @media(max-width:760px){.g2,.g3,.g4{grid-template-columns:1fr}.flow{flex-direction:column}.arr{transform:rotate(90deg)}.slide{padding:26px 16px 90px}
 .row{grid-template-columns:1fr 1fr}.row.hd{display:none}
 table,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:2px 0}td[data-l]::before{content:attr(data-l)": ";color:var(--mut);font-size:.78rem}}
+.eco{margin-top:12px}
+.eco-top{border:2px solid var(--acc);border-radius:10px;text-align:center;font-weight:700;padding:5px}
+.eco-row{display:grid;grid-template-columns:1.2fr auto 1.6fr;gap:12px;margin-top:8px;align-items:stretch}
+.eco-main{border-color:var(--acc)}.eco .card{padding:9px 12px}.eco .card p{margin:.15em 0;font-size:.86rem}.eco h3{margin:0}
+.eco-arrow{align-self:center;text-align:center;max-width:90px;color:var(--acc)}.eco-arrow b{display:block;font-size:2rem}
+.eco-side{display:grid;gap:6px}
+.eco-base{border:1px solid var(--acc2);color:var(--acc2);border-radius:10px;text-align:center;padding:5px;margin-top:8px;font-size:.85rem}
+.eco-l{color:var(--warn);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:760px){.eco-row{grid-template-columns:1fr}.eco-arrow{max-width:none}.eco-arrow b{transform:rotate(90deg)}}
 </style>
 </head>
 <body>
@@ -242,21 +251,46 @@ table,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid va
 
 <section class="slide" data-t="Future vision"><div class="in">
 <div class="kick">Future vision</div>
-<h2>Every staff walks onto the practice field knowing they're working on what will win this week.</h2>
-<p class="lead">That is the goal for coaching. The bigger prize is what practice evidence does for the rest of the organization.</p>
-<div class="flow">
-<div class="card"><h3>Understand</h3><p>Opponent and ourselves</p></div><div class="arr">→</div>
-<div class="card"><h3>Decide</h3><p>What matters this week</p></div><div class="arr">→</div>
-<div class="card"><h3>Prepare</h3><p>Scripts, cards, reps</p></div><div class="arr">→</div>
-<div class="card"><h3>Learn</h3><p>What held up, then start again</p></div>
+<h2 style="margin-bottom:0">Every staff walks onto the practice field knowing they're working on what will win this week.</h2>
+<div class="eco">
+<div class="eco-top">Teamworks Football</div>
+<div class="eco-row">
+<div class="card eco-main"><span class="eco-l">A · Coaching expands</span><h3>Coaching</h3><p>Today: scouting, game plan, practice, cards</p><p class="ok">+ Game Prep+ recommendations</p><p class="ok">+ Film technique insights</p></div>
+<div class="eco-arrow"><span class="eco-l">B · It feeds the rest</span><b>→</b></div>
+<div class="eco-side">
+<div class="card"><h3>Player Personnel</h3><p>Repeat gaps by position shape recruiting and portal needs</p></div>
+<div class="card"><h3>GM</h3><p>Practice growth adds context on players with few snaps before renewal</p></div>
+<div class="card"><h3>Performance</h3><p>Planned reps and movement inform workload and safe technique</p></div>
 </div>
-<div class="grid g4">
-<div class="card"><h3>GM</h3><p>Shows game metrics such as <a href="https://teamworks.com/blog/teamworks-gm-brings-football-performance-data-into-your-budget-decisions">impact and snap count</a>. Practice adds context on players with few snaps before a renewal decision.</p></div>
-<div class="card"><h3>Player Personnel</h3><p>Gaps that repeat by position become recruiting and transfer needs.</p></div>
-<div class="card"><h3>Performance</h3><p>Planned reps meet player workload, so preparation doesn't cost health.</p></div>
-<div class="card"><h3>Coaching</h3><p>Each week's history makes the next recommendation sharper for that staff.</p></div>
 </div>
-<p class="note">These links are possibilities to validate, with role-based permissions: practice data should not reach front-office decisions without the staff's agreement. Ambition, not a roadmap commitment.</p>
+<div class="eco-base">Shared data: PFF grades · Telemetry tracking and video · Zelus models <span class="mut">(assumed role)</span></div>
+</div>
+<p style="margin:12px 0 0"><span class="eco-l">C · The business upside</span></p>
+<div class="grid g2" style="margin-top:4px">
+<table style="margin:0"><thead><tr><th>Added a year</th><th>Assumed</th><th>Revenue</th></tr></thead><tbody>
+<tr><td data-l="Layer">Game Prep+</td><td data-l="Assumed">50 programs × $25K</td><td data-l="Revenue">$1.25M</td></tr>
+<tr><td data-l="Layer">Film technique add-on</td><td data-l="Assumed">30 × $15K</td><td data-l="Revenue">$450K</td></tr>
+<tr><td data-l="Layer">GM or Personnel pull-through</td><td data-l="Assumed">15 × $20K</td><td data-l="Revenue">$300K</td></tr>
+<tr><td data-l="Layer"><b>Total</b></td><td data-l="Assumed"></td><td data-l="Revenue"><b>$2M</b></td></tr>
+</tbody></table>
+<div class="card"><h3>Metrics to move</h3><ul><li>PFF-only programs upgrading to Coaching</li><li>Teamworks products per program</li><li>Net revenue retention</li><li>Weekly use through the season</li></ul></div>
+</div>
+<p class="note">Placeholder prices and counts to show the shape, not a forecast. Coaching upgrade revenue is extra and left out: there is no public price. Practice data reaches front-office tools only with the staff's permission.</p>
+</div></section>
+
+<section class="slide" data-t="Next: what film can teach"><div class="in">
+<div class="kick">Future vision · Film</div>
+<h2>Tracking shows where a player went. Film can show how.</h2>
+<p class="lead">Pad and torso sensors don't show feet, hands, hips or eyes. Practice and game film can, when the player is visible.</p>
+<table><thead><tr><th>Position</th><th>What film could read</th><th>Example insight (invented)</th><th>How feasible</th></tr></thead><tbody>
+<tr><td data-l="Position"><b>Receiver</b></td><td data-l="Reads">Release, stem, feet at the break</td><td data-l="Insight">Against press, he takes a false step and loses the inside release.</td><td data-l="Feasible"><span class="ok">Best start: open space</span></td></tr>
+<tr><td data-l="Position"><b>Defensive back</b></td><td data-l="Reads">Stance, hip turn, eyes</td><td data-l="Insight">He opens his hips early and gives up the comeback.</td><td data-l="Feasible"><span class="ok">Good</span></td></tr>
+<tr><td data-l="Position"><b>Quarterback</b></td><td data-l="Reads">Drop depth, base, release</td><td data-l="Insight">His base narrows under pressure and throws sail.</td><td data-l="Feasible">Medium</td></tr>
+<tr><td data-l="Position"><b>Offensive line</b></td><td data-l="Reads">First step, pad level, hands</td><td data-l="Insight">His first step is late to the wide rusher.</td><td data-l="Feasible">Medium to hard</td></tr>
+<tr><td data-l="Position"><b>Under the pile</b></td><td data-l="Reads">Hidden</td><td data-l="Insight">No claim made.</td><td data-l="Feasible"><span class="bad">Don't try</span></td></tr>
+</tbody></table>
+<p><b>What the coach gets:</b> the clip, the pattern across reps, a drill to fix it, and a check on whether practice changed it on Saturday.</p>
+<p class="note">A hypothesis, not a built capability. It depends on camera angle, frame rate and accuracy. I'd start with receivers and defensive backs, and show nothing until it agrees with position coaches' own grades.</p>
 </div></section>
 
 <nav><button id="pv" aria-label="Previous">←</button><select id="ix" aria-label="Slide index"></select><button id="nx" aria-label="Next">→</button></nav>
